@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><base href="https://d16ilfvy4mv02r.cloudfront.net/workspaces/w8qSD9hjmBmYgVfthepI3zfttuuXEHPa/0b453446-67d5-4595-b83b-c4781011ea08/files/">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Elite MP Team — Jiu-Jitsu Curuçá</title>
+<style>
+:root{--red:#cc0000;--dark:#060606;--card:#111;--card2:#171717;--border:#1d1d1d;--text:#f0f0f0;--muted:#555;--green:#4caf50;--yellow:#f9a825;--blue:#1565c0;--online:#00e676;}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--dark);color:var(--text);min-height:100vh;}
+
+/* ───── LOGIN ───── */
+#SL{display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:24px 18px 44px;background:radial-gradient(ellipse at 50% 0%,#1c0000,#060606 70%);}
+.l-logo{width:110px;height:110px;border-radius:50%;border:4px solid var(--red);box-shadow:0 0 55px rgba(204,0,0,.45);margin:10px 0 10px;object-fit:cover;}
+.l-title{font-size:1.5rem;font-weight:900;text-transform:uppercase;text-align:center;letter-spacing:1px;}
+.l-sub{color:var(--red);font-size:.71rem;letter-spacing:3px;text-transform:uppercase;margin:3px 0 6px;text-align:center;}
+.l-city{color:var(--muted);font-size:.68rem;margin-bottom:20px;text-align:center;}
+.rtabs{display:flex;background:#111;border:1px solid var(--border);border-radius:14px;padding:4px;width:100%;max-width:390px;margin-bottom:14px;gap:3px;}
+.rtab{flex:1;padding:10px 4px;border:none;background:none;color:var(--muted);font-size:.72rem;font-weight:700;border-radius:10px;cursor:pointer;transition:all .2s;text-align:center;}
+.rtab.on{background:var(--red);color:#fff;}
+.lbox{width:100%;max-width:390px;}
+.lerr{background:#1a0000;border:1px solid #4a0000;border-radius:11px;padding:10px 14px;margin-bottom:12px;font-size:.8rem;color:#ff6b6b;display:none;text-align:center;}
+.linfo{background:#0a1500;border:1px solid #1a3500;border-radius:11px;padding:10px 14px;margin-bottom:12px;font-size:.78rem;color:#66bb6a;text-align:center;line-height:1.5;}
+.lg{margin-bottom:13px;}
+.lg label{display:block;font-size:.68rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:5px;}
+.lg input,.lg select{width:100%;background:var(--card);border:1.5px solid var(--border);border-radius:12px;padding:14px;color:var(--text);font-size:.92rem;outline:none;transition:border .2s;font-family:inherit;}
+.lg input:focus,.lg select:focus{border-color:var(--red);}
+.lg select option{background:#111;}
+.btn-login{width:100%;background:var(--red);color:#fff;border:none;border-radius:12px;padding:15px;font-size:.96rem;font-weight:800;cursor:pointer;letter-spacing:1px;text-transform:uppercase;transition:opacity .15s;margin-top:2px;}
+.btn-login:active{opacity:.8;}
+.ldiv{text-align:center;color:var(--muted);font-size:.72rem;margin:12px 0;}
+.btn-guest{width:100%;background:transparent;border:1px solid #232323;color:var(--muted);border-radius:12px;padding:11px;font-size:.82rem;cursor:pointer;}
+.lhint{text-align:center;font-size:.72rem;color:var(--muted);margin-top:10px;line-height:1.55;}
+
+/* ───── APP ───── */
+#SA{display:none;padding-bottom:74px;}
+header{background:linear-gradient(180deg,#000,#0a0a0a);border-bottom:3px solid var(--red);padding:10px 14px;position:sticky;top:0;z-index:200;}
+.hi{display:flex;align-items:center;justify-content:space-between;}
+.hil{display:flex;align-items:center;gap:10px;}
+.hlogo{width:44px;height:44px;border-radius:50%;border:2px solid var(--red);object-fit:cover;}
+.htitle{font-size:1rem;font-weight:900;}
+.hsub{font-size:.62rem;color:var(--red);text-transform:uppercase;letter-spacing:2px;}
+.hir{display:flex;align-items:center;gap:6px;}
+.ubadge{font-size:.62rem;font-weight:700;padding:3px 8px;border-radius:20px;white-space:nowrap;}
+.ubm{background:#1a0000;border:1px solid #4a0000;color:#ff4444;}
+.ubi{background:#0a1500;border:1px solid #1a3500;color:#66bb6a;}
+.uba{background:#0a0a1a;border:1px solid #1a1a4a;color:#64b5f6;}
+.ubg{background:var(--card2);border:1px solid var(--border);color:var(--muted);}
+.hbtn{background:none;border:none;color:var(--muted);font-size:1.1rem;cursor:pointer;padding:4px;}
+.online-btn{background:none;border:1px solid #1a2a1a;border-radius:20px;padding:3px 8px;cursor:pointer;display:flex;align-items:center;gap:4px;font-size:.65rem;color:#4caf50;}
+.online-dot{width:7px;height:7px;border-radius:50%;background:var(--online);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(0,230,118,.5)}50%{box-shadow:0 0 0 6px rgba(0,230,118,0)}}
+.notif-wrap{position:relative;}
+.notif-bell{background:none;border:none;color:var(--muted);font-size:1.18rem;cursor:pointer;padding:4px;}
+.notif-badge{position:absolute;top:-1px;right:-1px;background:var(--red);color:#fff;border-radius:50%;width:16px;height:16px;font-size:.58rem;font-weight:900;display:none;align-items:center;justify-content:center;border:2px solid var(--dark);}
+.notif-badge.show{display:flex;}
+
+/* ───── NAV ───── */
+nav{position:fixed;bottom:0;left:0;right:0;background:#080808;border-top:2px solid var(--border);display:flex;justify-content:space-around;padding:7px 0 10px;z-index:200;}
+nav button{background:none;border:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.55rem;cursor:pointer;transition:color .2s;min-width:38px;}
+nav button.on{color:var(--red);}
+nav button .ni{font-size:1.15rem;}
+
+/* ───── PAGES ───── */
+.page{display:none;padding:13px 13px 14px;animation:fi .2s ease;}
+.page.on{display:block;}
+@keyframes fi{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+
+/* ───── TEAM / EQUIPE ───── */
+.belt-filter{display:flex;gap:5px;overflow-x:auto;padding-bottom:4px;margin-bottom:13px;-ms-overflow-style:none;scrollbar-width:none;}
+.belt-filter::-webkit-scrollbar{display:none;}
+.bfchip{background:var(--card2);border:1px solid var(--border);border-radius:20px;padding:5px 12px;font-size:.68rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:all .2s;color:var(--muted);}
+.bfchip.on{background:var(--red);border-color:var(--red);color:#fff;}
+.team-grid{display:flex;flex-direction:column;gap:8px;}
+.member-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:border .15s,background .15s;}
+.member-card:active{opacity:.85;}
+.member-card.online-member{border-color:#1a3a1a;}
+.member-av-wrap{position:relative;flex-shrink:0;}
+.member-av-wrap .online-ind{position:absolute;bottom:1px;right:1px;width:11px;height:11px;border-radius:50%;background:var(--online);border:2px solid var(--card);animation:pulse 2s infinite;}
+.member-info{flex:1;min-width:0;}
+.member-name{font-weight:700;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.member-role{font-size:.67rem;color:var(--muted);margin-top:2px;}
+.member-belt{display:flex;align-items:center;gap:5px;margin-top:4px;}
+.member-jj{font-size:.64rem;color:var(--muted);}
+.inst-section{background:linear-gradient(135deg,#0a1a0a,var(--card));border:1px solid #1a2a1a;border-radius:14px;padding:12px;margin-bottom:8px;}
+
+/* ───── COMPONENTS ───── */
+.stitle{font-size:.66rem;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:12px;font-weight:700;display:flex;align-items:center;justify-content:space-between;}
+.stitle .ab{font-size:1.3rem;cursor:pointer;background:none;border:none;color:var(--red);line-height:1;}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:none;border-radius:10px;padding:9px 14px;font-size:.82rem;font-weight:700;cursor:pointer;transition:opacity .15s;text-transform:uppercase;font-family:inherit;letter-spacing:.3px;}
+.btn:active{opacity:.76;}
+.bfull{width:100%;display:flex;}
+.bred{background:var(--red);color:#fff;}
+.boutl{background:transparent;border:1px solid var(--red);color:var(--red);}
+.bgrn{background:#0a2a0a;border:1px solid #2a6a2a;color:var(--green);}
+.bylw{background:#1a1500;border:1px solid #3a3000;color:var(--yellow);}
+.bmut{background:var(--card2);border:1px solid var(--border);color:var(--muted);}
+.bblue{background:#0a1020;border:1px solid #1a2a50;color:#64b5f6;}
+.bsm{padding:6px 11px;font-size:.72rem;}
+.bico{padding:6px 9px;border-radius:8px;}
+.mt6{margin-top:6px;}.mt8{margin-top:8px;}.mt12{margin-top:12px;}.mt16{margin-top:16px;}
+.fg{margin-bottom:11px;}
+.fg label{display:block;font-size:.67rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:5px;}
+.fg input,.fg select,.fg textarea{width:100%;background:#0b0b0b;border:1.5px solid var(--border);border-radius:10px;padding:11px 12px;color:var(--text);font-size:.88rem;outline:none;transition:border .2s;font-family:inherit;}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--red);}
+.fg select option{background:#111;}
+.fg textarea{resize:none;height:78px;}
+.fg input[type="color"]{height:46px;padding:4px;}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.bdg{font-size:.59rem;font-weight:700;padding:2px 7px;border-radius:20px;text-transform:uppercase;letter-spacing:.8px;display:inline-block;}
+.bpag{background:#0a2a0a;color:var(--green);border:1px solid #1a4a1a;}
+.bpen{background:#1a1500;color:var(--yellow);border:1px solid #3a3000;}
+.batd{background:#1a0000;color:#ff6b6b;border:1px solid #4a0000;}
+.bapr{background:#0a2a0a;color:var(--green);border:1px solid #1a4a1a;}
+.hero{background:linear-gradient(135deg,#1a0000,#0a0a0a);border:1px solid #2a0000;border-radius:16px;padding:22px 16px;text-align:center;margin-bottom:15px;}
+.hero-logo{width:90px;height:90px;border-radius:50%;border:4px solid var(--red);margin-bottom:10px;box-shadow:0 0 28px rgba(204,0,0,.42);object-fit:cover;}
+.hero h2{font-size:1.3rem;font-weight:900;text-transform:uppercase;}
+.hero .hinst{color:var(--red);font-size:.76rem;letter-spacing:2px;margin-top:4px;}
+.hero .hloc{color:var(--muted);font-size:.71rem;margin-top:6px;}
+.bbar{display:flex;justify-content:center;gap:5px;margin-top:11px;}
+.bseg{height:9px;border-radius:3px;flex:1;max-width:36px;}
+.schi{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--red);border-radius:11px;padding:11px 13px;margin-bottom:7px;display:flex;justify-content:space-between;align-items:center;}
+.sday{font-weight:700;font-size:.84rem;}
+.scls{font-size:.7rem;color:var(--muted);margin-top:2px;}
+.stim{color:var(--red);font-weight:700;font-size:.78rem;text-align:right;}
+.ucard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px;margin-bottom:9px;}
+.uctop{display:flex;align-items:center;gap:11px;margin-bottom:9px;}
+.ucinfo{flex:1;min-width:0;}
+.ucnome{font-weight:700;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ucmeta{font-size:.68rem;color:var(--muted);margin-top:3px;display:flex;align-items:center;gap:4px;}
+.ucacts{display:flex;gap:5px;flex-wrap:wrap;}
+.tcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px;margin-bottom:9px;}
+.tcnome{font-weight:700;font-size:.9rem;}
+.tcinst{font-size:.69rem;color:var(--muted);margin-top:3px;}
+.strow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:13px;}
+.stbox{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:11px 5px;text-align:center;}
+.stbox .sn{font-size:1.3rem;font-weight:900;}
+.stbox .sl{font-size:.61rem;color:var(--muted);margin-top:3px;}
+.pbar{background:#111;border-radius:20px;height:8px;overflow:hidden;margin:5px 0;}
+.pfill{height:100%;border-radius:20px;transition:width .6s;}
+.chkrow{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--border);}
+.chkrow:last-child{border-bottom:none;}
+.chkrow .cn{flex:1;font-size:.84rem;}
+.chkbox{width:25px;height:25px;border-radius:7px;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.76rem;flex-shrink:0;transition:all .15s;}
+.chkbox.ck{background:var(--red);border-color:var(--red);}
+.mcard{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:11px 13px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;}
+.mmes{font-weight:700;font-size:.86rem;}
+.mval{font-size:.69rem;color:var(--muted);margin-top:2px;}
+.ncard{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:11px;}
+.nhdr{background:linear-gradient(90deg,#1a0000,#111);padding:11px 13px;border-bottom:1px solid var(--border);}
+.nbdg{background:var(--red);color:#fff;font-size:.58rem;padding:2px 8px;border-radius:20px;text-transform:uppercase;font-weight:700;letter-spacing:1px;display:inline-block;margin-bottom:4px;}
+.nhdr h3{font-size:.88rem;font-weight:700;}
+.nbody{padding:10px 13px;font-size:.78rem;color:var(--muted);line-height:1.55;}
+.nacts{padding:0 13px 9px;display:flex;gap:6px;}
+.plcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px;margin-bottom:8px;cursor:pointer;transition:border .2s;position:relative;}
+.plcard.sel{border-color:var(--red);background:#1a0000;}
+.plchk{position:absolute;top:10px;right:10px;width:18px;height:18px;border-radius:50%;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.62rem;}
+.plcard.sel .plchk{background:var(--red);border-color:var(--red);}
+.pltop{display:flex;justify-content:space-between;align-items:center;padding-right:24px;}
+.plnome{font-weight:700;font-size:.87rem;}
+.plpreco{color:var(--red);font-weight:900;font-size:.92rem;}
+.pldesc{font-size:.68rem;color:var(--muted);margin-top:3px;}
+.gcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px;margin-bottom:9px;}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:15px;}
+.qcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px;text-align:center;cursor:pointer;transition:border .15s;}
+.qcard:active{opacity:.84;}
+.qcard .qi{font-size:1.8rem;margin-bottom:6px;}
+.qcard h3{font-size:.84rem;font-weight:700;}
+.qcard p{font-size:.68rem;color:var(--muted);margin-top:3px;}
+.fhist{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:11px;}
+.frow{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #161616;font-size:.76rem;}
+.frow:last-child{border-bottom:none;}
+/* Tabs */
+.ptabs{display:flex;background:#0e0e0e;border:1px solid var(--border);border-radius:12px;padding:4px;gap:3px;margin-bottom:14px;overflow-x:auto;-ms-overflow-style:none;scrollbar-width:none;}
+.ptabs::-webkit-scrollbar{display:none;}
+.ptab{flex:0 0 auto;padding:8px 12px;border:none;background:none;color:var(--muted);font-size:.68rem;font-weight:700;border-radius:9px;cursor:pointer;transition:all .2s;white-space:nowrap;}
+.ptab.on{background:var(--red);color:#fff;}
+.ptab-content{display:none;}
+.ptab-content.on{display:block;}
+/* Config sections */
+.cfg-section{border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:11px;}
+.cfg-head{background:var(--card2);padding:11px 14px;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);}
+.cfg-body{padding:13px;}
+/* Info rows */
+.irow{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #161616;font-size:.78rem;}
+.irow:last-child{border-bottom:none;}
+.irow .ik{color:var(--muted);}
+.irow .iv{font-weight:600;text-align:right;max-width:60%;}
+/* Dashboard */
+.dash-card{background:linear-gradient(135deg,var(--card),var(--card2));border:1px solid var(--border);border-radius:13px;padding:14px;margin-bottom:10px;}
+.dash-num{font-size:2.3rem;font-weight:900;line-height:1;}
+.dash-lbl{font-size:.69rem;color:var(--muted);margin-top:4px;}
+.dash-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;}
+/* Alert */
+.alert{border-radius:11px;padding:10px 13px;font-size:.78rem;margin-bottom:10px;display:flex;gap:8px;align-items:flex-start;line-height:1.5;}
+.alert-info{background:#0a0a1a;border:1px solid #1a1a3a;color:#64b5f6;}
+.alert-warn{background:#1a1500;border:1px solid #3a3000;color:var(--yellow);}
+.alert-ok{background:#0a1a0a;border:1px solid #1a3a1a;color:var(--green);}
+.alert-red{background:#1a0000;border:1px solid #3a0000;color:#ff6b6b;}
+/* Profile hero */
+.prf-hero{background:linear-gradient(135deg,#1a0000,#111);border:1px solid #2a0000;border-radius:16px;padding:20px 16px;text-align:center;margin-bottom:14px;}
+/* Notification cards */
+.nc-card{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:11px 13px;margin-bottom:7px;cursor:pointer;}
+.nc-card.unread{border-left:4px solid var(--red);background:#110000;}
+/* Schedule slot */
+.sch-slot{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px 13px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;}
+.sch-name{font-weight:700;font-size:.84rem;}
+.sch-time{font-size:.7rem;color:var(--muted);margin-top:2px;}
+/* Form section */
+.form-section{background:linear-gradient(90deg,#1a0000,transparent);border-left:3px solid var(--red);padding:7px 12px;margin:14px 0 10px;border-radius:0 8px 8px 0;}
+.form-section-lbl{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--red);}
+/* Avatar upload */
+.av-upload{text-align:center;margin-bottom:16px;}
+.av-upload .av-btn{margin-top:8px;display:inline-block;background:var(--card2);border:1px solid var(--border);color:var(--muted);border-radius:9px;padding:6px 13px;font-size:.7rem;cursor:pointer;}
+/* Report */
+.rpt-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #161616;font-size:.78rem;}
+.rpt-row:last-child{border-bottom:none;}
+/* Stat4 */
+.stat4{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;}
+.stat4 .stbox{padding:14px 8px;}
+.stat4 .sn{font-size:1.5rem;}
+/* Online modal row */
+.orow{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #161616;font-size:.82rem;}
+.orow:last-child{border-bottom:none;}
+/* Modal */
+#MB{display:none;position:fixed;inset:0;background:rgba(0,0,0,.93);z-index:500;align-items:flex-end;justify-content:center;}
+#MB.op{display:flex;}
+#MX{background:#111;border:1px solid var(--border);border-radius:22px 22px 0 0;width:100%;max-height:93vh;overflow-y:auto;padding:18px 15px 40px;animation:su .3s ease;}
+@keyframes su{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.mhdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;}
+.mtitle{font-size:.98rem;font-weight:800;}
+.mclose{background:none;border:none;color:var(--muted);font-size:1.3rem;cursor:pointer;padding:4px;}
+/* Toast */
+#toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(14px);background:#111;border:1px solid var(--border);border-radius:11px;padding:9px 16px;font-size:.78rem;z-index:999;opacity:0;transition:all .3s;white-space:nowrap;pointer-events:none;}
+#toast.sh{opacity:1;transform:translateX(-50%) translateY(0);}
+.empty{text-align:center;padding:32px 16px;color:var(--muted);}
+.empty .ei{font-size:2.8rem;margin-bottom:9px;}
+.empty p{font-size:.77rem;line-height:1.55;}
+.sep{height:1px;background:var(--border);margin:14px 0;}
+</style>
+</head>
+<body>
+
+<!-- ══════ LOGIN ══════ -->
+<div id="SL">
+  <img src="logo.jpg" class="l-logo" onerror="this.style.display='none'" alt="Logo">
+  <div class="l-title">Elite MP Team</div>
+  <div class="l-sub">Jiu-Jitsu</div>
+  <div class="l-city">📍 Curuçá — Pará</div>
+  <div class="rtabs">
+    <button class="rtab on" onclick="SR('aluno')" id="rt-aluno">🥋 Aluno</button>
+    <button class="rtab" onclick="SR('instrutor')" id="rt-instrutor">👨‍🏫 Instrutor</button>
+    <button class="rtab" onclick="SR('mestre')" id="rt-mestre">⭐ Mestre</button>
+  </div>
+  <div class="lbox">
+    <div id="linfo" class="linfo" style="display:none"></div>
+    <div class="lerr" id="lerr"></div>
+    <div class="lg"><label id="llbl">Seu Nome</label><input id="luser" placeholder="Digite seu nome" autocomplete="username" autocapitalize="words"/></div>
+    <div class="lg"><label>Senha</label><input type="password" id="lpass" placeholder="••••••••" onkeydown="if(event.key==='Enter')DL()"/></div>
+    <button class="btn-login" onclick="DL()">🔐 Entrar</button>
+    <div class="ldiv">— ou —</div>
+    <button class="btn-guest" onclick="DG()">👁️ Acessar como Visitante</button>
+    <div class="lhint" id="lhint">Acesso criado pelo instrutor · Alunos recebem login e senha do professor</div>
+  </div>
+</div>
+
+<!-- ══════ APP ══════ -->
+<div id="SA">
+  <header>
+    <div class="hi">
+      <div class="hil">
+        <img src="logo.jpg" class="hlogo" onerror="this.style.display='none'" alt="">
+        <div><div class="htitle" id="hac">Elite MP Team</div><div class="hsub" id="hsb">Jiu-Jitsu • Curuçá</div></div>
+      </div>
+      <div class="hir">
+        <button class="online-btn" onclick="mOnline()"><div class="online-dot"></div><span id="onlineCnt">0</span></button>
+        <div class="notif-wrap">
+          <button class="notif-bell" onclick="mNotifs()">🔔</button>
+          <div class="notif-badge" id="notifBadge">0</div>
+        </div>
+        <span class="ubadge ubg" id="ubdg">👁️ Visitante</span>
+        <button class="hbtn" id="hbtnCfg" onclick="GT('admin')" title="Configurações" style="display:none">⚙️</button>
+        <button class="hbtn" onclick="DOut()" title="Sair">🚪</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="page-home"       class="page on"><div class="hero" id="hHero"></div><div class="stitle">⚡ Acesso Rápido</div><div class="qgrid" id="hCards"></div><div class="stitle">🗓️ Próximos Treinos</div><div id="hSched"></div><div class="stitle mt8">📢 Notícias</div><div id="hNews"></div></div>
+  <div id="page-equipe"     class="page"><div id="cEq"></div></div>
+  <div id="page-horarios"   class="page"><div id="cHor"></div></div>
+  <div id="page-noticias"   class="page"><div id="cNot"></div></div>
+  <div id="page-alunos"     class="page"><div id="cAlu"></div></div>
+  <div id="page-turmas"     class="page"><div id="cTur"></div></div>
+  <div id="page-frequencia" class="page"><div id="cFrq"></div></div>
+  <div id="page-mensalidades" class="page"><div id="cMen"></div></div>
+  <div id="page-graduacoes" class="page"><div id="cGrd"></div></div>
+  <div id="page-perfil"     class="page"><div id="cPrf"></div></div>
+  <div id="page-matricula"  class="page"><div id="cMat"></div></div>
+  <div id="page-admin"      class="page"><div id="cAdm"></div></div>
+
+  <nav id="appNav"></nav>
+</div>
+
+<div id="MB" onclick="if(event.target===this)CM()"><div id="MX"><div class="mhdr"><span class="mtitle" id="MT"></span><button class="mclose" onclick="CM()">✕</button></div><div id="MC"></div></div></div>
+<div id="toast"></div>
+
+<script>
+// ══════════════════════════════════════════════════════════
+// DADOS PADRÃO
+// ══════════════════════════════════════════════════════════
+const DCFG={academia:'Elite MP Team',local:'Curuçá, Pará — Brasil',subtitulo:'Jiu-Jitsu • Curuçá',wa:'5591999649386',ig:'elitempteamjiujitsu',instrutor:'Vitor Vaz',corAcento:'#cc0000',planos:[{nome:'Mensal',preco:'R$ 120/mês',desc:'Acesso ilimitado · Sem fidelidade'},{nome:'Trimestral',preco:'R$ 99/mês',desc:'3 meses · Acesso total'},{nome:'Anual',preco:'R$ 79/mês',desc:'12 meses · 2 meses grátis'}]};
+
+const DUSR=[
+  {id:'u_mestre',tipo:'mestre',nome:'Mestre Elite',username:'mestre elite',senha:'mestre123',foto:null,telefone:'91999649386',email:'mestre@elitemp.com',dataNascimento:'1980-01-01',faixa:'preta',grau:4,dataInicioFaixa:'2010-01-01',dataInicioJJ:'2000-01-01',status:'ativo',bio:'Fundador da Elite MP Team. 26 anos de Jiu-Jitsu.',instagram:'',turmaIds:[]},
+  {id:'u_vitor',tipo:'instrutor',nome:'Vitor Vaz',username:'vitorvaz',senha:'vaz2204',foto:null,telefone:'91999649386',email:'vitor@elitemp.com',dataNascimento:'1992-03-15',faixa:'preta',grau:1,dataInicioFaixa:'2020-01-01',dataInicioJJ:'2010-01-01',status:'ativo',bio:'Especialista em competição. Faixa preta CBJJ.',instagram:'',turmaIds:['t1','t3']},
+  {id:'u_igor',tipo:'instrutor',nome:'Igor França',username:'igor franca',senha:'igor123',foto:null,telefone:'91988887777',email:'igor@elitemp.com',dataNascimento:'1995-07-22',faixa:'marrom',grau:3,dataInicioFaixa:'2022-06-01',dataInicioJJ:'2012-01-01',status:'ativo',bio:'Especialista em kids e iniciantes.',instagram:'',turmaIds:['t2']},
+  {id:'u_gabriel',tipo:'instrutor',nome:'Gabriel Nascimento',username:'gabriel nascimento',senha:'gabriel123',foto:null,telefone:'91977776666',email:'gabriel@elitemp.com',dataNascimento:'1998-11-08',faixa:'azul',grau:4,dataInicioFaixa:'2021-03-01',dataInicioJJ:'2018-01-01',status:'ativo',bio:'Fundamentos e adultos iniciantes.',instagram:'',turmaIds:['t4']},
+];
+
+const DTUR=[
+  {id:'t1',nome:'Adulto — Noturno',instrutorId:'u_vitor',alunoIds:[],tipo:'adulto',cor:'#cc0000',horarios:[{dia:'Segunda',ini:'19:00',fim:'20:30'},{dia:'Quarta',ini:'19:00',fim:'20:30'},{dia:'Sexta',ini:'19:00',fim:'21:00'}]},
+  {id:'t2',nome:'Kids — Vespertino',instrutorId:'u_igor',alunoIds:[],tipo:'kids',cor:'#1565c0',horarios:[{dia:'Terça',ini:'17:00',fim:'18:00'},{dia:'Quinta',ini:'17:00',fim:'18:00'}]},
+  {id:'t3',nome:'Competição — Elite',instrutorId:'u_vitor',alunoIds:[],tipo:'competicao',cor:'#e65100',horarios:[{dia:'Sábado',ini:'09:00',fim:'11:00'}]},
+  {id:'t4',nome:'Fundamentos',instrutorId:'u_gabriel',alunoIds:[],tipo:'adulto',cor:'#6a1b9a',horarios:[{dia:'Segunda',ini:'18:00',fim:'19:00'},{dia:'Quarta',ini:'18:00',fim:'19:00'}]},
+];
+
+const DHOR=[{dia:'Segunda',turma:'Fundamentos — Iniciantes',ini:'18:00',fim:'19:00'},{dia:'Segunda',turma:'Jiu-Jitsu — Adulto',ini:'19:00',fim:'20:30'},{dia:'Terça',turma:'Kids (6–12 anos)',ini:'17:00',fim:'18:00'},{dia:'Quarta',turma:'Kids (6–12 anos)',ini:'17:00',fim:'18:00'},{dia:'Quarta',turma:'Fundamentos — Iniciantes',ini:'18:00',fim:'19:00'},{dia:'Quinta',turma:'Jiu-Jitsu — Adulto',ini:'19:00',fim:'20:30'},{dia:'Sexta',turma:'Treino Livre / Sparring',ini:'19:00',fim:'21:00'},{dia:'Sábado',turma:'Treino Geral + Competição',ini:'09:00',fim:'11:00'}];
+const DNOT=[{id:'n1',titulo:'Campeonato Regional 2026',corpo:'Nossa equipe estará presente! Inscrições abertas para todas as faixas.',badge:'🏆 Competição',autor:'Mestre',data:'2026-05-01'},{id:'n2',titulo:'Parabéns aos atletas!',corpo:'Medalhas de ouro, prata e bronze no último torneio. OSS! 🥋',badge:'🎖️ Resultado',autor:'Mestre',data:'2026-04-15'},{id:'n3',titulo:'Cerimônia de Troca de Faixas',corpo:'Em breve: cerimônia especial de graduação. Fique atento!',badge:'🥋 Graduação',autor:'Mestre',data:'2026-04-01'}];
+
+const CBJJ_A={branca:{next:'azul',nl:'Faixa Azul',mi:16,ma:2,cor:'#1565c0'},azul:{next:'roxa',nl:'Faixa Roxa',mi:16,ma:2,cor:'#6a1b9a'},roxa:{next:'marrom',nl:'Faixa Marrom',mi:16,ma:1.5,cor:'#5d4037'},marrom:{next:'preta',nl:'Faixa Preta',mi:19,ma:1,cor:'#111'},preta:{next:null}};
+const CBJJ_K={branca:{next:'amarela',nl:'Faixa Amarela',mi:4,ma:1,cor:'#f9a825'},amarela:{next:'laranja',nl:'Faixa Laranja',mi:5,ma:1,cor:'#e65100'},laranja:{next:'verde',nl:'Faixa Verde',mi:7,ma:1,cor:'#2e7d32'},verde:{next:null}};
+const BC={branca:{l:'Branca',c:'#ddd',bd:'1px solid #aaa'},azul:{l:'Azul',c:'#1565c0'},roxa:{l:'Roxa',c:'#6a1b9a'},marrom:{l:'Marrom',c:'#5d4037'},preta:{l:'Preta',c:'#111',bd:'1px solid #444'},amarela:{l:'Amarela',c:'#f9a825'},laranja:{l:'Laranja',c:'#e65100'},verde:{l:'Verde',c:'#2e7d32'},cinza:{l:'Cinza',c:'#607d8b'}};
+const MESES=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const DIAS=['Segunda','Terça','Quarta','Quinta','Sexta','Sábado','Domingo'];
+const NORD={branca:0,amarela:1,laranja:2,cinza:3,verde:4,azul:5,roxa:6,marrom:7,preta:8};
+const NTYPE={mensalidade:{icon:'💰',cor:'#f9a825',label:'Financeiro'},novo_aluno:{icon:'👥',cor:'#4caf50',label:'Novo Aluno'},graduacao:{icon:'🏅',cor:'#cc0000',label:'Graduação'},comunicado:{icon:'📢',cor:'#64b5f6',label:'Comunicado'},sistema:{icon:'⚙️',cor:'#555',label:'Sistema'}};
+
+// ══════════════════════════════════════════════════════════
+// DB
+// ══════════════════════════════════════════════════════════
+const DB={
+  g(k,d){try{const v=localStorage.getItem(k);return v!==null?JSON.parse(v):d;}catch{return d;}},
+  s(k,v){localStorage.setItem(k,JSON.stringify(v));},
+  getCfg(){return Object.assign({},DCFG,this.g('em_cfg',{}));},saveCfg(v){this.s('em_cfg',v);},
+  getUsers(){return this.g('em_users',DUSR);},
+  saveUsers(v){this.s('em_users',v);RT.broadcast('users');},
+  getTurmas(){return this.g('em_turmas',DTUR);},saveTurmas(v){this.s('em_turmas',v);RT.broadcast('turmas');},
+  getPres(){return this.g('em_pres',[]);},savePres(v){this.s('em_pres',v);RT.broadcast('pres');},
+  getMens(){return this.g('em_mens',[]);},saveMens(v){this.s('em_mens',v);RT.broadcast('mens');},
+  getHors(){return this.g('em_hors',DHOR);},saveHors(v){this.s('em_hors',v);},
+  getNots(){return this.g('em_nots',DNOT);},saveNots(v){this.s('em_nots',v);RT.broadcast('nots');},
+  getNotifs(){return this.g('em_notifs',[]);},saveNotifs(v){this.s('em_notifs',v.slice(0,100));},
+  uid(){return 'u'+Date.now()+'_'+Math.random().toString(36).slice(2,6);},
+  byId(id){return this.getUsers().find(u=>u.id===id);},
+  byTid(id){return this.getTurmas().find(t=>t.id===id);},
+  alunos(){return this.getUsers().filter(u=>u.tipo==='aluno');},
+  instrutores(){return this.getUsers().filter(u=>u.tipo==='instrutor');},
+  mestre(){return this.getUsers().find(u=>u.tipo==='mestre');},
+};
+
+// ══════════════════════════════════════════════════════════
+// SISTEMA DE NOTIFICAÇÕES
+// ══════════════════════════════════════════════════════════
+const NOTIF={
+  create(type,title,body,dedup=false){
+    if(dedup){const ex=DB.getNotifs().find(n=>n.type===type&&!n.read);if(ex)return;}
+    const ns=DB.getNotifs();
+    ns.unshift({id:DB.uid(),type,title,body,read:false,ts:Date.now()});
+    DB.saveNotifs(ns);this.updateBell();this.tryPush(title,body);RT.broadcast('notifs');
+  },
+  getUnread(){return DB.getNotifs().filter(n=>!n.read);},
+  markAllRead(){DB.saveNotifs(DB.getNotifs().map(n=>({...n,read:true})));this.updateBell();},
+  clear(){DB.saveNotifs([]);this.updateBell();},
+  updateBell(){const c=this.getUnread().length;const el=document.getElementById('notifBadge');if(el){el.textContent=c;el.classList.toggle('show',c>0);}},
+  tryPush(title,body){if('Notification' in window&&Notification.permission==='granted'){try{new Notification(title,{body,icon:'logo.jpg'});}catch(e){}}},
+  requestPermission(){if('Notification' in window&&Notification.permission==='default')Notification.requestPermission().then(p=>{if(p==='granted')toast('🔔 Notificações push ativadas!');});},
+  checkAll(){
+    if(!CU)return;
+    if(CU.tipo==='aluno'){
+      const{mes,ano}=nMes();const at=DB.getMens().filter(m=>m.alunoId===CU.id&&m.status!=='pago'&&(m.ano<ano||(m.ano===ano&&m.mes<mes)));
+      if(at.length)this.create('mensalidade','💰 Mensalidade em Atraso',`Você tem ${at.length} mensalidade(s) em atraso!`,true);
+      return;
+    }
+    const{mes,ano}=nMes();
+    const at=DB.getMens().filter(m=>m.status!=='pago'&&(m.ano<ano||(m.ano===ano&&m.mes<mes)));
+    if(at.length)this.create('mensalidade','💰 Mensalidades Atrasadas',`${at.length} mensalidade(s) em atraso`,true);
+    const pend=DB.alunos().filter(a=>a.statusMatricula==='pendente');
+    if(pend.length)this.create('novo_aluno','👥 Matrículas Pendentes',`${pend.length} aluno(s) aguardando aprovação`,true);
+    const el=DB.alunos().filter(a=>cG(a)?.ok);
+    if(el.length)this.create('graduacao','🏅 Elegíveis para Graduação',`${el.length} aluno(s) prontos para graduar`,true);
+  },
+};
+
+// ══════════════════════════════════════════════════════════
+// REAL-TIME
+// ══════════════════════════════════════════════════════════
+const RT={
+  ch:null,hb:null,
+  init(){try{this.ch=new BroadcastChannel('elite_mp_v4');}catch(e){this.ch=null;}if(this.ch)this.ch.onmessage=e=>this.onMsg(e.data);},
+  start(uid){this.ping(uid);this.hb=setInterval(()=>this.ping(uid),15000);setInterval(()=>{this.updateCnt();NOTIF.updateBell();},8000);},
+  stop(uid){if(uid){try{localStorage.removeItem('rt_on_'+uid);}catch{}}clearInterval(this.hb);},
+  ping(uid){if(!uid)return;const u=DB.byId(uid);try{localStorage.setItem('rt_on_'+uid,JSON.stringify({id:uid,nome:u?.nome||'?',tipo:u?.tipo||'aluno',ts:Date.now()}));}catch{}this.updateCnt();},
+  getOnline(){const now=Date.now(),r=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k?.startsWith('rt_on_')){try{const d=JSON.parse(localStorage.getItem(k));if(d&&now-d.ts<60000)r.push(d);}catch{}}}return r;},
+  isOnline(uid){const d=localStorage.getItem('rt_on_'+uid);if(!d)return false;try{return Date.now()-JSON.parse(d).ts<60000;}catch{return false;}},
+  updateCnt(){const el=document.getElementById('onlineCnt');if(el)el.textContent=this.getOnline().length;},
+  broadcast(type){if(this.ch)try{this.ch.postMessage({type});}catch{}},
+  onMsg(data){
+    if(!data)return;this.updateCnt();NOTIF.updateBell();
+    const rl={users:()=>{if(AP==='alunos')rAlunos();if(AP==='perfil')rPerfil();if(AP==='equipe')rEquipe();},pres:()=>{if(AP==='frequencia')rFreq();},mens:()=>{if(AP==='mensalidades')rMens();},nots:()=>{if(AP==='noticias')rNots();},turmas:()=>{if(AP==='turmas')rTurmas();},notifs:()=>NOTIF.updateBell()};
+    if(rl[data.type])rl[data.type]();
+  },
+};
+
+// ══════════════════════════════════════════════════════════
+// STATE & UTILS
+// ══════════════════════════════════════════════════════════
+let CU=null,AP='home',LR='aluno',FT=null,PS=0,TF=null,EQ_FILTER='todos';
+
+function toast(m,t='ok'){const el=document.getElementById('toast');el.textContent=m;const s={ok:{bg:'#0a2a0a',bc:'#1a4a1a',c:'#4caf50'},err:{bg:'#2a0000',bc:'#6a0000',c:'#ff6b6b'},info:{bg:'#0a0a1a',bc:'#1a1a3a',c:'#64b5f6'}}[t]||{bg:'#111',bc:'#333',c:'#aaa'};el.style.cssText=`background:${s.bg};border-color:${s.bc};color:${s.c};`;el.classList.add('sh');setTimeout(()=>el.classList.remove('sh'),2800);}
+function age(d){if(!d)return 0;const b=new Date(d),n=new Date();let a=n.getFullYear()-b.getFullYear();if(n.getMonth()-b.getMonth()<0||(n.getMonth()===b.getMonth()&&n.getDate()<b.getDate()))a--;return a;}
+function yrs(d){if(!d)return 0;return(new Date()-new Date(d))/(1000*60*60*24*365.25);}
+function fd(d){return d?new Date(d+'T12:00').toLocaleDateString('pt-BR'):'—';}
+function fdl(d){return d?new Date(d+'T12:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'2-digit',weekday:'short'}):'—';}
+function tsAgo(ts){const d=Date.now()-ts;if(d<60000)return'agora';if(d<3600000)return Math.floor(d/60000)+'min';if(d<86400000)return Math.floor(d/3600000)+'h';return Math.floor(d/86400000)+'d';}
+function nMes(){const d=new Date();return{mes:d.getMonth()+1,ano:d.getFullYear()};}
+function isAdmin(){return CU?.tipo==='mestre'||CU?.tipo==='instrutor';}
+// Gera username a partir do nome (remove acentos, lowercase)
+function genUsername(nome){return nome.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();}
+function av(u,sz=44){const s=`width:${sz}px;height:${sz}px;border-radius:50%;object-fit:cover;display:block;flex-shrink:0;`;if(u&&u.foto)return`<img src="${u.foto}" style="${s}border:2px solid #2a2a2a;" alt="">`;const ini=(u?.nome||'?').split(' ').map(n=>n[0]).join('').slice(0,2).toUpperCase();const bg={mestre:'#3a0000',instrutor:'#0a2a0a',aluno:'#0a0a2a'}[u?.tipo]||'#1a1a1a';return`<div style="${s}background:${bg};border:2px solid #2a2a2a;display:flex;align-items:center;justify-content:center;font-size:${sz*.36}px;font-weight:700;color:#fff">${ini}</div>`;}
+function bh(f,g=0,w=38,h=14){const b=BC[f]||{c:'#333'};const gr=Array.from({length:g||0}).map(()=>`<div style="width:3px;height:${h-4}px;border-radius:2px;background:rgba(0,0,0,0.45)"></div>`).join('');return`<div style="background:${b.c};width:${w}px;height:${h}px;border-radius:4px;${b.bd?'border:'+b.bd+';':''}display:flex;align-items:center;justify-content:flex-end;padding-right:2px;gap:2px;flex-shrink:0">${gr}</div>`;}
+function cG(u){if(!u)return null;const a=age(u.dataNascimento),kids=a<16,rules=kids?CBJJ_K:CBJJ_A,r=rules[u.faixa];if(!r||!r.next)return{prox:null};const tf=yrs(u.dataInicioFaixa),ok_i=a>=(r.mi||0),ok_t=tf>=(r.ma||0);return{prox:r.next,nl:r.nl,cor:r.cor,ok:ok_i&&ok_t,ok_i,ok_t,fi:Math.max(0,(r.mi||0)-a),ft:Math.max(0,(r.ma||0)-tf),tf,mi:r.mi,ma:r.ma,pct:Math.min(100,(tf/(r.ma||1))*100),idade:a};}
+function OM(t,h){document.getElementById('MT').textContent=t;document.getElementById('MC').innerHTML=h;document.getElementById('MB').classList.add('op');}
+function CM(){document.getElementById('MB').classList.remove('op');document.getElementById('MC').innerHTML='';}
+function pTab(id){const pg=document.getElementById('page-'+AP);if(!pg)return;pg.querySelectorAll('.ptab').forEach(b=>b.classList.toggle('on',b.dataset.tab===id));pg.querySelectorAll('.ptab-content').forEach(c=>c.classList.toggle('on',c.id==='ptab-'+id));}
+function admTab(id){const pg=document.getElementById('cAdm');if(!pg)return;pg.querySelectorAll('.ptab').forEach(b=>b.classList.toggle('on',b.dataset.tab===id));pg.querySelectorAll('.ptab-content').forEach(c=>c.classList.toggle('on',c.id==='admtab-'+id));({'dash':admDash,'hors':admHors,'acad':admAcad,'fin':admFin,'com':admCom,'dados':admDados})[id]?.();}
+
+// ══════════════════════════════════════════════════════════
+// AUTH — LOGIN POR NOME + SENHA
+// ══════════════════════════════════════════════════════════
+function SR(r){
+  LR=r;
+  ['aluno','instrutor','mestre'].forEach(x=>document.getElementById('rt-'+x).classList.toggle('on',x===r));
+  const info={
+    aluno:'Digite seu nome (ou apelido) + senha definida pelo seu instrutor',
+    instrutor:'Digite seu usuário e senha cadastrados pelo mestre',
+    mestre:'Acesso exclusivo ao Mestre da academia'
+  };
+  const lbl={aluno:'Seu Nome',instrutor:'Usuário / Nome',mestre:'Usuário'};
+  document.getElementById('lhint').textContent=info[r];
+  document.getElementById('llbl').textContent=lbl[r]||'Nome';
+  document.getElementById('lerr').style.display='none';
+  document.getElementById('linfo').style.display='none';
+}
+
+function DL(){
+  const inp=document.getElementById('luser').value.trim();
+  const pwd=document.getElementById('lpass').value;
+  if(!inp){toast('Digite seu usuário/nome','err');return;}
+  if(!pwd){toast('Digite sua senha','err');return;}
+  const us=DB.getUsers();
+  const inpClean=genUsername(inp).replace(/\s+/g,''); // sem acentos, sem espaços
+  const inpSpace=genUsername(inp); // sem acentos, com espaços
+  const inpFirst=inpSpace.split(' ')[0];
+  // Filtra por tipo
+  const pool=LR==='mestre'?us.filter(u=>u.tipo==='mestre'):LR==='instrutor'?us.filter(u=>u.tipo==='instrutor'):us.filter(u=>u.tipo==='aluno');
+  // Busca: username exato, nome sem espaço, nome completo, primeiro nome
+  let u=pool.find(x=>{
+    const xUser=(x.username||'').toLowerCase().replace(/\s+/g,'');
+    const xClean=genUsername(x.nome).replace(/\s+/g,'');
+    const xSpace=genUsername(x.nome);
+    const xFirst=xSpace.split(' ')[0];
+    const match=xUser===inpClean||xClean===inpClean||xSpace===inpSpace||xFirst===inpFirst;
+    return match&&x.senha===pwd;
+  });
+  if(!u){
+    const el=document.getElementById('lerr');
+    el.textContent='❌ Usuário ou senha incorretos. Verifique com seu instrutor.';
+    el.style.display='block';
+    return;
+  }
+  if(u.status==='inativo'){
+    const el=document.getElementById('lerr');
+    el.textContent='❌ Conta inativa. Entre em contato com seu instrutor.';
+    el.style.display='block';
+    return;
+  }
+  CU=u;EA();
+}
+function DG(){CU=null;EA();}
+function EA(){
+  document.getElementById('SL').style.display='none';
+  document.getElementById('SA').style.display='block';
+  document.getElementById('lpass').value='';
+  document.getElementById('lerr').style.display='none';
+  document.getElementById('luser').value='';
+  if(CU){
+    RT.start(CU.id);
+    setTimeout(()=>{NOTIF.checkAll();NOTIF.requestPermission();},1200);
+    setTimeout(()=>toast('👋 Bem-vindo, '+CU.nome.split(' ')[0]+'!','ok'),400);
+  }
+  SUI();GT('home');
+}
+function DOut(){if(!confirm('Sair da conta?'))return;if(CU)RT.stop(CU.id);CU=null;AP='home';document.getElementById('SA').style.display='none';document.getElementById('SL').style.display='flex';document.getElementById('luser').value='';document.getElementById('lpass').value='';}
+
+// ══════════════════════════════════════════════════════════
+// UI SETUP
+// ══════════════════════════════════════════════════════════
+function SUI(){
+  const cfg=DB.getCfg();
+  document.getElementById('hac').textContent=cfg.academia||'Elite MP Team';
+  document.getElementById('hsb').textContent=cfg.subtitulo||'Jiu-Jitsu • Curuçá';
+  if(cfg.corAcento)document.documentElement.style.setProperty('--red',cfg.corAcento);
+  const bd=document.getElementById('ubdg'),tp=CU?.tipo;
+  if(!tp){bd.textContent='👁️ Visitante';bd.className='ubadge ubg';}
+  else if(tp==='mestre'){bd.textContent='⭐ '+CU.nome.split(' ')[0];bd.className='ubadge ubm';}
+  else if(tp==='instrutor'){bd.textContent='👨‍🏫 '+CU.nome.split(' ')[0];bd.className='ubadge ubi';}
+  else{bd.textContent='🥋 '+CU.nome.split(' ')[0];bd.className='ubadge uba';}
+  BN();RT.updateCnt();NOTIF.updateBell();
+  const hbtnCfg=document.getElementById('hbtnCfg');
+  if(hbtnCfg)hbtnCfg.style.display=isAdmin()?'block':'none';
+}
+function BN(){
+  const tp=CU?.tipo||'guest';
+  const ns={
+    // Aluno vê: Home | Equipe | Frequência | Mensalidade | Perfil
+    aluno:[{id:'home',i:'🏠',l:'Início'},{id:'equipe',i:'🥋',l:'Equipe'},{id:'frequencia',i:'✅',l:'Frequência'},{id:'mensalidades',i:'💰',l:'Mensalidade'},{id:'perfil',i:'👤',l:'Perfil'}],
+    // Instrutor e Mestre = mesmos poderes
+    instrutor:[{id:'home',i:'🏠',l:'Início'},{id:'equipe',i:'🥋',l:'Equipe'},{id:'turmas',i:'👥',l:'Turmas'},{id:'mensalidades',i:'💰',l:'Finan.'},{id:'admin',i:'⚙️',l:'Admin'}],
+    mestre:[{id:'home',i:'🏠',l:'Início'},{id:'equipe',i:'🥋',l:'Equipe'},{id:'alunos',i:'👥',l:'Alunos'},{id:'mensalidades',i:'💰',l:'Finan.'},{id:'admin',i:'⚙️',l:'Admin'}],
+    guest:[{id:'home',i:'🏠',l:'Início'},{id:'horarios',i:'🗓️',l:'Horários'},{id:'noticias',i:'📢',l:'Notícias'},{id:'matricula',i:'📋',l:'Matrícula'}]
+  };
+  document.getElementById('appNav').innerHTML=(ns[tp]||ns.guest).map(x=>`<button id="nb-${x.id}" onclick="GT('${x.id}')" class="${AP===x.id?'on':''}"><span class="ni">${x.i}</span>${x.l}</button>`).join('');
+}
+function GT(p){
+  document.querySelectorAll('.page').forEach(x=>x.classList.remove('on'));
+  document.querySelectorAll('#appNav button').forEach(x=>x.classList.remove('on'));
+  AP=p;const el=document.getElementById('page-'+p);if(el)el.classList.add('on');
+  const nb=document.getElementById('nb-'+p);if(nb)nb.classList.add('on');
+  ({home:rHome,equipe:rEquipe,horarios:rHors,noticias:rNots,alunos:rAlunos,turmas:rTurmas,frequencia:rFreq,mensalidades:rMens,graduacoes:rGrad,perfil:rPerfil,matricula:rMat,admin:rAdmin})[p]?.();
+  window.scrollTo(0,0);
+}
+
+// ══════════════════════════════════════════════════════════
+// MODAL ONLINE
+// ══════════════════════════════════════════════════════════
+function mOnline(){
+  const ol=RT.getOnline();
+  const ico={mestre:'⭐',instrutor:'👨‍🏫',aluno:'🥋'};
+  OM('🟢 Online Agora',`<div style="margin-bottom:12px;font-size:.76rem;color:var(--muted)">${ol.length} membro(s) conectado(s)</div>${ol.length===0?'<div class="empty"><div class="ei">😴</div><p>Nenhum online.</p></div>':ol.map(o=>`<div class="orow"><div style="width:9px;height:9px;border-radius:50%;background:var(--online);flex-shrink:0"></div><div style="flex:1">${ico[o.tipo]||'👤'} <strong>${o.nome}</strong></div><span style="font-size:.67rem;color:var(--muted);text-transform:capitalize">${o.tipo}</span></div>`).join('')}<div style="margin-top:12px;font-size:.69rem;color:var(--muted);text-align:center">Atualiza a cada 30s</div>`);
+}
+
+// MODAL NOTIFICAÇÕES
+function mNotifs(){
+  const ns=DB.getNotifs();const unread=ns.filter(n=>!n.read).length;
+  OM('🔔 Notificações',`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><span style="font-size:.76rem;color:var(--muted)">${unread} não lida(s)</span><div style="display:flex;gap:6px"><button class="btn bmut bsm" onclick="NOTIF.markAllRead();mNotifs()">✓ Todas</button><button class="btn bmut bsm" onclick="NOTIF.clear();mNotifs()">🗑️</button></div></div>${ns.length===0?'<div class="empty"><div class="ei">🔔</div><p>Nenhuma notificação.</p></div>':ns.map(n=>{const nt=NTYPE[n.type]||NTYPE.sistema;return`<div class="nc-card ${n.read?'':'unread'}" onclick="NOTIF.markRead?.(this);this.classList.remove('unread')"><div style="display:flex;gap:10px;align-items:flex-start"><div style="font-size:1.4rem">${nt.icon}</div><div><div style="font-weight:700;font-size:.84rem">${n.title}</div><div style="font-size:.72rem;color:var(--muted);margin-top:3px">${n.body}</div><div style="font-size:.62rem;color:var(--muted);margin-top:5px">${tsAgo(n.ts)} · <span style="color:${nt.cor}">${nt.label}</span></div></div></div></div>`;}).join('')}<div style="margin-top:14px;border-top:1px solid var(--border);padding-top:12px"><button class="btn bgrn bfull" onclick="NOTIF.requestPermission()">🔔 Ativar Push</button></div>`);
+}
+
+// ══════════════════════════════════════════════════════════
+// HOME
+// ══════════════════════════════════════════════════════════
+function rHome(){
+  const cfg=DB.getCfg(),tp=CU?.tipo||'guest';
+  document.getElementById('hHero').innerHTML=`<img src="${cfg.logo||'logo.jpg'}" class="hero-logo" onerror="this.style.display='none'" alt=""><h2>${cfg.academia||'Elite MP Team'}</h2><div class="hinst">★ ${cfg.instrutor||'Vitor Vaz'} ★</div><div class="hloc">📍 ${cfg.local||'Curuçá, Pará'}</div><div class="bbar"><div class="bseg" style="background:#ddd"></div><div class="bseg" style="background:#1565c0"></div><div class="bseg" style="background:#6a1b9a"></div><div class="bseg" style="background:#5d4037"></div><div class="bseg" style="background:#111;border:1px solid #444"></div></div>`;
+  const cs={
+    mestre:[{i:'👥',l:'Alunos',s:'Gerenciar',a:"GT('alunos')"},{i:'🥋',l:'Equipe',s:'Ver todos',a:"GT('equipe')"},{i:'⚙️',l:'Admin',s:'Painel',a:"GT('admin')"},{i:'📢',l:'Publicar',s:'Comunicado',a:"GT('noticias')"}],
+    instrutor:[{i:'🥋',l:'Equipe',s:'Ver todos',a:"GT('equipe')"},{i:'👥',l:'Turmas',s:'Gerenciar',a:"GT('turmas')"},{i:'⚙️',l:'Admin',s:'Painel',a:"GT('admin')"},{i:'📢',l:'Publicar',s:'Comunicado',a:"GT('noticias')"}],
+    aluno:[{i:'🥋',l:'Equipe',s:'Ver colegas',a:"GT('equipe')"},{i:'✅',l:'Frequência',s:'Meus treinos',a:"GT('frequencia')"},{i:'💰',l:'Mensalidade',s:'Meu plano',a:"GT('mensalidades')"},{i:'🏅',l:'Graduação',s:'Próxima faixa',a:"GT('graduacoes')"}],
+    guest:[{i:'🗓️',l:'Horários',s:'Grade',a:"GT('horarios')"},{i:'📢',l:'Notícias',s:'Eventos',a:"GT('noticias')"},{i:'📋',l:'Matrícula',s:'Inscreva-se!',a:"GT('matricula')",h:true},{i:'📞',l:'WhatsApp',s:'Contato',a:`window.open('https://wa.me/${cfg.wa}','_blank')`}]
+  };
+  document.getElementById('hCards').innerHTML=(cs[tp]||cs.guest).map(c=>`<div class="qcard" style="${c.h?'border-color:var(--red);background:linear-gradient(135deg,#1a0000,#111)':''}" onclick="${c.a}"><div class="qi">${c.i}</div><h3 style="${c.h?'color:var(--red)':''}">${c.l}</h3><p>${c.s}</p></div>`).join('');
+  document.getElementById('hSched').innerHTML=DB.getHors().slice(0,4).map(h=>`<div class="schi"><div><div class="sday">${h.dia}</div><div class="scls">${h.turma}</div></div><div class="stim">${h.ini}<br>${h.fim}</div></div>`).join('');
+  document.getElementById('hNews').innerHTML=DB.getNots().slice(0,2).map(n=>`<div class="ncard"><div class="nhdr"><div class="nbdg">${n.badge}</div><h3>${n.titulo}</h3></div><div class="nbody">${n.corpo}</div></div>`).join('')||'<div class="empty"><p>Nenhuma novidade.</p></div>';
+}
+
+// ══════════════════════════════════════════════════════════
+// EQUIPE — todos veem os perfis de todos
+// ══════════════════════════════════════════════════════════
+function rEquipe(){
+  const todos=DB.getUsers().filter(u=>u.status==='ativo'||u.tipo!=='aluno');
+  const mestre=todos.filter(u=>u.tipo==='mestre');
+  const instrutores=todos.filter(u=>u.tipo==='instrutor');
+  let alunos=todos.filter(u=>u.tipo==='aluno'&&(u.status==='ativo'||u.statusMatricula==='aprovado'));
+  // Filtro de faixa
+  if(EQ_FILTER!=='todos')alunos=alunos.filter(a=>a.faixa===EQ_FILTER);
+  // Ordenar alunos: faixa (desc) → nome
+  alunos.sort((a,b)=>{const od=(NORD[b.faixa]||0)-(NORD[a.faixa]||0);return od!==0?od:a.nome.localeCompare(b.nome);});
+
+  const faixasPresentes=[...new Set(todos.filter(u=>u.tipo==='aluno').map(u=>u.faixa))].sort((a,b)=>(NORD[b]||0)-(NORD[a]||0));
+
+  let html=`<div class="stitle">🥋 Elite MP Team — Equipe<span style="font-size:.72rem;font-weight:400;color:var(--muted)">${todos.length} membros</span></div>`;
+
+  // MESTRE
+  if(mestre.length){
+    html+=`<div style="margin-bottom:8px">`;
+    mestre.forEach(u=>{html+=memberCard(u,true);});
+    html+=`</div>`;
+  }
+
+  // INSTRUTORES
+  if(instrutores.length){
+    html+=`<div style="font-size:.66rem;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:2px;margin-bottom:6px">👨‍🏫 Instrutores</div>`;
+    instrutores.forEach(u=>{html+=memberCard(u,true);});
+  }
+
+  // FILTROS FAIXA
+  html+=`<div style="font-size:.66rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:2px;margin:12px 0 7px">🥋 Alunos</div>`;
+  html+=`<div class="belt-filter"><button class="bfchip ${EQ_FILTER==='todos'?'on':''}" onclick="EQ_FILTER='todos';rEquipe()">Todos (${todos.filter(u=>u.tipo==='aluno').length})</button>${faixasPresentes.map(f=>{const cnt=todos.filter(u=>u.tipo==='aluno'&&u.faixa===f).length;return`<button class="bfchip ${EQ_FILTER===f?'on':''}" onclick="EQ_FILTER='${f}';rEquipe()" style="${EQ_FILTER===f?'':''}">${BC[f]?.l||f} (${cnt})</button>`;}).join('')}</div>`;
+
+  if(alunos.length===0){html+='<div class="empty"><div class="ei">👥</div><p>Nenhum aluno encontrado.</p></div>';}
+  else{html+=`<div class="team-grid">${alunos.map(u=>memberCard(u,false)).join('')}</div>`;}
+
+  document.getElementById('cEq').innerHTML=html;
+}
+
+function memberCard(u,destaque){
+  const b=BC[u.faixa]||{l:'—'};
+  const isOnl=RT.isOnline(u.id);
+  const jjYrs=yrs(u.dataInicioJJ);
+  const roleLabel={mestre:'⭐ Mestre',instrutor:'👨‍🏫 Instrutor',aluno:'🥋 Aluno'}[u.tipo]||'';
+  const borderColor=u.tipo==='mestre'?'var(--red)':u.tipo==='instrutor'?'#1a3a1a':'var(--border)';
+  return`<div class="member-card ${isOnl?'online-member':''}" style="border-color:${isOnl?'#1a3a1a':borderColor}" onclick="vMember('${u.id}')">
+    <div class="member-av-wrap">
+      ${av(u,50)}
+      ${isOnl?'<div class="online-ind"></div>':''}
+    </div>
+    <div class="member-info">
+      <div class="member-name">${u.nome}</div>
+      <div class="member-role">${roleLabel}${isOnl?' · <span style="color:var(--online);font-weight:700">● Online</span>':''}</div>
+      <div class="member-belt">${bh(u.faixa,u.grau||0,32,12)}<span style="font-size:.68rem;color:var(--muted)">Faixa ${b.l}${u.grau?' — '+u.grau+' grau':''}</span></div>
+      ${jjYrs>0?`<div class="member-jj">${jjYrs.toFixed(0)} ano(s) no JJ</div>`:''}
+    </div>
+  </div>`;
+}
+
+function vMember(id){
+  const u=DB.byId(id);if(!u)return;
+  const b=BC[u.faixa]||{l:'—'};
+  const ps=DB.getPres().filter(p=>p.alunoId===id).length;
+  const g=cG(u);
+  const isOnl=RT.isOnline(u.id);
+  const ts=DB.getTurmas().filter(t=>u.tipo==='instrutor'?t.instrutorId===id:t.alunoIds.includes(id));
+  OM('👤 '+u.nome,`
+    <div style="text-align:center;margin-bottom:15px">
+      <div style="position:relative;display:inline-block">
+        ${av(u,82)}
+        ${isOnl?`<div style="position:absolute;bottom:3px;right:3px;width:14px;height:14px;border-radius:50%;background:var(--online);border:2px solid #111"></div>`:''}
+      </div>
+      <h3 style="margin-top:9px;font-size:1rem;font-weight:900">${u.nome}</h3>
+      <div style="font-size:.7rem;color:var(--muted);margin-top:2px">${{mestre:'⭐ Mestre da Academia',instrutor:'👨‍🏫 Instrutor',aluno:'🥋 Aluno'}[u.tipo]||''}</div>
+      ${isOnl?`<div style="font-size:.68rem;color:var(--online);margin-top:4px;font-weight:700">● Online agora</div>`:`<div style="font-size:.68rem;color:var(--muted);margin-top:4px">Offline</div>`}
+      <div style="margin-top:8px;display:inline-flex;align-items:center;gap:7px;background:#1a0000;border:1px solid #2a0000;padding:5px 14px;border-radius:20px">${bh(u.faixa,u.grau||0,30,12)}<span style="font-size:.76rem;font-weight:700">Faixa ${b.l}${u.grau?' — '+u.grau+' grau':''}</span></div>
+    </div>
+    <div class="strow">
+      <div class="stbox"><div class="sn" style="color:var(--red)">${u.tipo==='aluno'?ps:new Set(ts.flatMap(t=>t.alunoIds)).size}</div><div class="sl">${u.tipo==='aluno'?'Treinos':'Alunos'}</div></div>
+      <div class="stbox"><div class="sn" style="color:var(--yellow)">${age(u.dataNascimento)||'—'}</div><div class="sl">Anos</div></div>
+      <div class="stbox"><div class="sn" style="color:var(--green)">${Math.floor(yrs(u.dataInicioJJ)||0)}</div><div class="sl">Anos JJ</div></div>
+    </div>
+    ${u.bio?`<div class="card" style="font-size:.78rem;color:var(--muted);line-height:1.6;margin-bottom:9px">${u.bio}</div>`:''}
+    <div class="card">
+      ${u.tipo==='aluno'?`<div class="irow"><span class="ik">Plano</span><span class="iv">${u.plano||'—'}</span></div>`:''}
+      <div class="irow"><span class="ik">Na faixa desde</span><span class="iv">${fd(u.dataInicioFaixa)}</span></div>
+      <div class="irow"><span class="ik">Início no JJ</span><span class="iv">${fd(u.dataInicioJJ)}</span></div>
+      ${ts.length?`<div class="irow"><span class="ik">${u.tipo==='instrutor'?'Turmas':'Turma'}</span><span class="iv">${ts.map(t=>t.nome).join(', ')}</span></div>`:''}
+    </div>
+    ${g?.ok?`<div class="alert alert-ok mt8"><span>🏅</span><span>Elegível para <strong>${g.nl}</strong>!</span></div>`:''}
+    ${u.telefone&&(isAdmin()||id===CU?.id)?`<button class="btn bgrn bfull mt12" onclick="window.open('https://wa.me/55${u.telefone.replace(/\D/g,'')}','_blank')">📲 WhatsApp — ${u.nome.split(' ')[0]}</button>`:''}
+    ${(id===CU?.id||isAdmin())?`<button class="btn boutl bfull mt8" onclick="CM();fEP('${id}')">✏️ Editar Perfil</button>`:''}
+  `);
+}
+
+// ══════════════════════════════════════════════════════════
+// HORÁRIOS
+// ══════════════════════════════════════════════════════════
+function rHors(){
+  const hs=DB.getHors();
+  const can=isAdmin();
+  const dOrder={Segunda:0,Terça:1,Quarta:2,Quinta:3,Sexta:4,Sábado:5,Domingo:6};
+  const sorted=[...hs].sort((a,b)=>(dOrder[a.dia]||0)-(dOrder[b.dia]||0));
+  const dias=[...new Set(sorted.map(h=>h.dia))];
+  let html=`<div class="stitle">🗓️ Grade de Treinos${can?'<button class="ab" onclick="fAddHor()">＋</button>':''}</div>`;
+  if(hs.length===0)html+='<div class="empty"><div class="ei">🗓️</div><p>Nenhum horário.</p></div>';
+  else dias.forEach(dia=>{
+    html+=`<div style="margin-bottom:13px"><div style="font-size:.66rem;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:2px;margin-bottom:7px">${dia}</div>`;
+    sorted.filter(h=>h.dia===dia).forEach(h=>{const i=hs.indexOf(h);html+=`<div class="sch-slot"><div><div class="sch-name">${h.turma}</div><div class="sch-time">${h.ini} – ${h.fim}</div></div><div style="display:flex;gap:5px">${can?`<button class="btn boutl bsm bico" onclick="fEditHor(${i})">✏️</button><button class="btn bmut bsm bico" onclick="dHor(${i})">🗑️</button>`:''}</div></div>`;});
+    html+='</div>';
+  });
+  document.getElementById('cHor').innerHTML=html;
+}
+function fAddHor(){OM('➕ Adicionar Horário',`<div class="fg"><label>Dia</label><select id="fhd">${DIAS.map(d=>`<option>${d}</option>`).join('')}</select></div><div class="fg"><label>Turma / Aula</label><input id="fht" placeholder="Ex: Jiu-Jitsu — Adulto"/></div><div class="fr"><div class="fg"><label>Início</label><input type="time" id="fhi" value="19:00"/></div><div class="fg"><label>Fim</label><input type="time" id="fhf" value="20:30"/></div></div><button class="btn bred bfull mt12" onclick="svHor()">✅ Salvar</button>`);}
+function svHor(){const t=document.getElementById('fht').value.trim();if(!t){toast('Informe o nome','err');return;}const h=DB.getHors();h.push({dia:document.getElementById('fhd').value,turma:t,ini:document.getElementById('fhi').value,fim:document.getElementById('fhf').value});DB.saveHors(h);CM();toast('✅ Adicionado!');rHors();}
+function fEditHor(i){const h=DB.getHors()[i];if(!h)return;OM('✏️ Editar Horário',`<div class="fg"><label>Dia</label><select id="fhd">${DIAS.map(d=>`<option ${d===h.dia?'selected':''}>${d}</option>`).join('')}</select></div><div class="fg"><label>Turma</label><input id="fht" value="${h.turma}"/></div><div class="fr"><div class="fg"><label>Início</label><input type="time" id="fhi" value="${h.ini}"/></div><div class="fg"><label>Fim</label><input type="time" id="fhf" value="${h.fim}"/></div></div><button class="btn bred bfull mt12" onclick="svEditHor(${i})">💾 Atualizar</button>`);}
+function svEditHor(i){const hs=DB.getHors();hs[i]={dia:document.getElementById('fhd').value,turma:document.getElementById('fht').value.trim()||hs[i].turma,ini:document.getElementById('fhi').value,fim:document.getElementById('fhf').value};DB.saveHors(hs);CM();toast('✅ Atualizado!');rHors();}
+function dHor(i){if(!confirm('Remover?'))return;const h=DB.getHors();h.splice(i,1);DB.saveHors(h);toast('✅ Removido');rHors();}
+
+// ══════════════════════════════════════════════════════════
+// NOTÍCIAS
+// ══════════════════════════════════════════════════════════
+function rNots(){const ns=DB.getNots(),can=isAdmin();document.getElementById('cNot').innerHTML=`<div class="stitle">📢 Notícias${can?'<button class="ab" onclick="fAddNot()">＋</button>':''}</div>${ns.map(n=>`<div class="ncard"><div class="nhdr"><div class="nbdg">${n.badge||'📢'}</div><h3>${n.titulo}</h3></div><div class="nbody">${n.corpo}</div>${can?`<div class="nacts"><button class="btn boutl bsm" onclick="fEditNot('${n.id}')">✏️</button><button class="btn bmut bsm" onclick="dNot('${n.id}')">🗑️</button></div>`:''}</div>`).join('')}${ns.length===0?'<div class="empty"><div class="ei">📢</div><p>Nenhuma notícia.</p></div>':''}`;}
+function fAddNot(){OM('📢 Nova Notícia',`<div class="fg"><label>Título *</label><input id="fnt" placeholder="Título"/></div><div class="fg"><label>Conteúdo *</label><textarea id="fnc" placeholder="Descrição..."></textarea></div><div class="fg"><label>Categoria</label><select id="fnb"><option value="🏆 Competição">🏆 Competição</option><option value="🎖️ Resultado">🎖️ Resultado</option><option value="🥋 Graduação">🥋 Graduação</option><option value="📅 Evento">📅 Evento</option><option value="📢 Informativo">📢 Informativo</option><option value="⚠️ Aviso">⚠️ Aviso</option></select></div><button class="btn bred bfull mt12" onclick="svNot()">✅ Publicar</button>`);}
+function fEditNot(id){const n=DB.getNots().find(x=>x.id===id);if(!n)return;OM('✏️ Editar',`<div class="fg"><label>Título</label><input id="fnt" value="${n.titulo}"/></div><div class="fg"><label>Conteúdo</label><textarea id="fnc">${n.corpo}</textarea></div><div class="fg"><label>Categoria</label><select id="fnb"><option value="🏆 Competição" ${n.badge==='🏆 Competição'?'selected':''}>🏆 Competição</option><option value="🎖️ Resultado" ${n.badge==='🎖️ Resultado'?'selected':''}>🎖️ Resultado</option><option value="🥋 Graduação" ${n.badge==='🥋 Graduação'?'selected':''}>🥋 Graduação</option><option value="📅 Evento" ${n.badge==='📅 Evento'?'selected':''}>📅 Evento</option><option value="📢 Informativo" ${n.badge==='📢 Informativo'?'selected':''}>📢 Informativo</option><option value="⚠️ Aviso" ${n.badge==='⚠️ Aviso'?'selected':''}>⚠️ Aviso</option></select></div><button class="btn bred bfull mt12" onclick="svEditNot('${id}')">💾 Atualizar</button>`);}
+function svEditNot(id){const ns=DB.getNots(),i=ns.findIndex(x=>x.id===id);if(i<0)return;ns[i].titulo=document.getElementById('fnt').value.trim()||ns[i].titulo;ns[i].corpo=document.getElementById('fnc').value.trim()||ns[i].corpo;ns[i].badge=document.getElementById('fnb').value;DB.saveNots(ns);CM();toast('✅ Atualizado!');rNots();}
+function svNot(){const t=document.getElementById('fnt').value.trim(),c=document.getElementById('fnc').value.trim();if(!t||!c){toast('Preencha os campos','err');return;}const ns=DB.getNots();ns.unshift({id:DB.uid(),titulo:t,corpo:c,badge:document.getElementById('fnb').value,autor:CU?.nome||'Sistema',data:new Date().toISOString().slice(0,10)});DB.saveNots(ns);NOTIF.create('comunicado','📢 '+t,c.slice(0,80));CM();toast('✅ Publicado!');rNots();}
+function dNot(id){if(!confirm('Excluir?'))return;DB.saveNots(DB.getNots().filter(n=>n.id!==id));toast('✅ Excluído');rNots();}
+
+// ══════════════════════════════════════════════════════════
+// ALUNOS (admin)
+// ══════════════════════════════════════════════════════════
+function rAlunos(){
+  const als=DB.alunos();
+  document.getElementById('cAlu').innerHTML=`
+    <div class="stitle">👥 Alunos (${als.length})<button class="ab" onclick="fAddAluno()">＋</button></div>
+    <div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${als.length}</div><div class="sl">Total</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${als.filter(a=>a.status==='ativo').length}</div><div class="sl">Ativos</div></div><div class="stbox"><div class="sn" style="color:var(--yellow)">${als.filter(a=>a.statusMatricula==='pendente').length}</div><div class="sl">Pendentes</div></div></div>
+    ${als.map(a=>cardAluno(a)).join('')}
+    ${als.length===0?'<div class="empty"><div class="ei">👥</div><p>Nenhum aluno.</p></div>':''}
+  `;
+}
+function cardAluno(a){
+  const b=BC[a.faixa]||{l:'—'},sm=a.statusMatricula||a.status;
+  const sc={aprovado:'bapr',ativo:'bapr',pendente:'bpen',rejeitado:'batd',inativo:'batd'}[sm]||'bpen';
+  const sl={aprovado:'✅ Ativo',ativo:'✅ Ativo',pendente:'⏳ Pendente',rejeitado:'❌',inativo:'❌'}[sm]||'⏳';
+  const isOnl=RT.isOnline(a.id);
+  return`<div class="ucard" style="border-left:3px solid ${isOnl?'var(--online)':'#64b5f6'}">
+    <div class="uctop">
+      <div style="position:relative">${av(a,44)}${isOnl?'<div style="position:absolute;bottom:1px;right:1px;width:10px;height:10px;border-radius:50%;background:var(--online);border:2px solid var(--card)"></div>':''}</div>
+      <div class="ucinfo"><div class="ucnome">${a.nome}</div><div class="ucmeta">${bh(a.faixa,a.grau||0,26,10)}<span>Faixa ${b.l}</span></div><div class="ucmeta" style="font-size:.63rem;background:#0a1500;border:1px solid #1a3500;border-radius:6px;padding:2px 6px;margin-top:2px">🔐 login: <strong>${a.username||a.nome.toLowerCase()}</strong> · senha: <strong style="color:var(--yellow)">${a.senha}</strong></div></div>
+      <span class="bdg ${sc}">${sl}</span>
+    </div>
+    <div class="ucacts">
+      <button class="btn bmut bsm" onclick="vMember('${a.id}')">👁️ Ver</button>
+      <button class="btn boutl bsm" onclick="fEP('${a.id}')">✏️ Editar</button>
+      ${sm!=='aprovado'&&sm!=='ativo'?`<button class="btn bgrn bsm" onclick="aprovar('${a.id}')">✅ Aprovar</button>`:''}
+      <button class="btn bylw bsm" onclick="vFA('${a.id}')">📅 Freq</button>
+      <button class="btn bmut bsm" onclick="vMA('${a.id}')">💰 Mens</button>
+      <button class="btn bgrn bsm bico" onclick="window.open('https://wa.me/55${(a.telefone||'').replace(/\D/g,'')}','_blank')">📲</button>
+      ${CU?.tipo==='mestre'?`<button class="btn bmut bsm bico" onclick="dAluno('${a.id}')">🗑️</button>`:''}
+    </div>
+  </div>`;
+}
+function aprovar(id){const us=DB.getUsers();const i=us.findIndex(u=>u.id===id);if(i<0)return;us[i].statusMatricula='aprovado';us[i].status='ativo';DB.saveUsers(us);gM(id);NOTIF.create('novo_aluno','✅ Aluno Aprovado',us[i].nome+' está ativo!');toast('✅ Aprovado!');rAlunos();}
+function dAluno(id){if(!confirm('Excluir?'))return;DB.saveUsers(DB.getUsers().filter(u=>u.id!==id));toast('✅ Excluído');rAlunos();}
+function vFA(id){CM();const u=DB.byId(id);if(!u)return;const ps=DB.getPres().filter(p=>p.alunoId===id).sort((a,b)=>b.data.localeCompare(a.data));const n=new Date();const mes=ps.filter(p=>{const d=new Date(p.data);return d.getMonth()===n.getMonth()&&d.getFullYear()===n.getFullYear();}).length;OM('📅 Freq — '+u.nome,`<div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${ps.length}</div><div class="sl">Total</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${mes}</div><div class="sl">Esse mês</div></div></div><div class="fhist">${ps.slice(0,30).map(p=>{const t=DB.byTid(p.turmaId);return`<div class="frow"><span>✅ ${fd(p.data)}</span><span style="color:var(--muted)">${t?.nome||'Treino'}</span></div>`;}).join('')||'<p style="text-align:center;padding:14px;color:var(--muted)">Nenhum treino.</p>'}</div>`);}
+function vMA(id){CM();const u=DB.byId(id);if(!u)return;const ms=DB.getMens().filter(m=>m.alunoId===id).sort((a,b)=>a.ano!==b.ano?b.ano-a.ano:b.mes-a.mes);OM('💰 Mens — '+u.nome,`<div class="card" style="margin-bottom:12px"><div class="irow"><span class="ik">Plano</span><span class="iv">${u.plano||'—'}</span></div></div>${ms.map(m=>{const cl={pago:'bpag',pendente:'bpen',atrasado:'batd'}[m.status]||'bpen';const lb={pago:'✅ Pago',pendente:'⏳ Pendente',atrasado:'❌ Atrasado'}[m.status]||'⏳';return`<div class="mcard"><div><div class="mmes">${MESES[m.mes-1]}/${m.ano}</div>${m.dataPgto?`<div class="mval">Pago ${fd(m.dataPgto)}</div>`:''}</div><div style="display:flex;align-items:center;gap:7px"><span class="bdg ${cl}">${lb}</span>${m.status!=='pago'?`<button class="btn bgrn bsm" onclick="mPago('${id}',${m.mes},${m.ano})">✓</button>`:''}</div></div>`;}).join('')}${ms.length===0?'<div class="empty"><p>Nenhuma mensalidade.</p></div>':''}<button class="btn bred bfull mt12" onclick="gM('${id}');vMA('${id}')">+ Gerar Mês</button>`);}
+
+// CADASTRO DE ALUNO — senha definida pelo admin
+function fAddAluno(){
+  const cfg=DB.getCfg();
+  OM('➕ Cadastrar Aluno',`
+    <div class="linfo" style="display:block">O aluno fará login com o nome dele + a senha que você definir aqui</div>
+    <div class="form-section"><div class="form-section-lbl">👤 Dados Pessoais</div></div>
+    <div class="fg"><label>Nome Completo *</label><input id="na-n" placeholder="Nome completo do aluno"/></div>
+    <div class="fr"><div class="fg"><label>Nascimento</label><input type="date" id="na-b"/></div><div class="fg"><label>Sexo</label><select id="na-s"><option value="">—</option><option>Masculino</option><option>Feminino</option></select></div></div>
+    <div class="fg"><label>Telefone</label><input id="na-t" type="tel" placeholder="(91) 9 9999-9999"/></div>
+    <div class="fg"><label>E-mail</label><input id="na-e" type="email"/></div>
+    <div class="form-section"><div class="form-section-lbl">🥋 Jiu-Jitsu</div></div>
+    <div class="fr"><div class="fg"><label>Faixa</label><select id="na-f">${Object.entries(BC).map(([k,v])=>`<option value="${k}">Faixa ${v.l}</option>`).join('')}</select></div><div class="fg"><label>Grau</label><select id="na-g"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div></div>
+    <div class="fr"><div class="fg"><label>Início na Faixa</label><input type="date" id="na-if" value="${new Date().toISOString().slice(0,10)}"/></div><div class="fg"><label>Início no JJ</label><input type="date" id="na-ij" value="${new Date().toISOString().slice(0,10)}"/></div></div>
+    <div class="fg"><label>Plano</label><select id="na-p">${(cfg.planos||[]).map(p=>`<option>${p.nome} — ${p.preco}</option>`).join('')}</select></div>
+    <div class="form-section"><div class="form-section-lbl">🔐 Acesso (Login)</div></div>
+    <div class="fg"><label>Senha para o Aluno *</label><input type="text" id="na-pw" placeholder="Ex: jiu123 · apelido · data de nasc."/></div>
+    <div style="background:#0a1500;border:1px solid #1a3500;border-radius:10px;padding:9px 12px;font-size:.73rem;color:#66bb6a;margin-bottom:12px">💡 O aluno entrará com o nome: <strong id="na-preview">—</strong> + a senha acima</div>
+    <button class="btn bred bfull" onclick="svAddAluno()">✅ Cadastrar Aluno</button>
+  `);
+  // Preview em tempo real
+  document.getElementById('na-n').addEventListener('input',function(){const el=document.getElementById('na-preview');if(el)el.textContent='"'+this.value.trim()+'"';});
+}
+function svAddAluno(){
+  const n=document.getElementById('na-n').value.trim();
+  const pw=document.getElementById('na-pw').value.trim();
+  if(!n){toast('Nome obrigatório','err');return;}
+  if(!pw||pw.length<3){toast('Senha obrigatória (mín 3 caracteres)','err');return;}
+  const us=DB.getUsers();
+  const nNorm=genUsername(n);
+  if(us.find(u=>u.tipo==='aluno'&&genUsername(u.nome)===nNorm)){toast('Aluno com este nome já existe','err');return;}
+  const tel=document.getElementById('na-t').value.replace(/\D/g,'');
+  const novo={id:DB.uid(),tipo:'aluno',nome:n,username:nNorm,senha:pw,foto:null,telefone:tel,email:document.getElementById('na-e').value.trim(),dataNascimento:document.getElementById('na-b').value,sexo:document.getElementById('na-s').value,faixa:document.getElementById('na-f').value||'branca',grau:parseInt(document.getElementById('na-g').value)||0,dataInicioFaixa:document.getElementById('na-if').value,dataInicioJJ:document.getElementById('na-ij').value,plano:document.getElementById('na-p').value,status:'ativo',statusMatricula:'aprovado',turmaIds:[],dataCadastro:new Date().toISOString().slice(0,10)};
+  us.push(novo);DB.saveUsers(us);gM(novo.id);
+  CM();
+  toast('✅ Aluno cadastrado!');
+  // Mostrar credenciais
+  OM('✅ Aluno Cadastrado!',`<div style="text-align:center;margin-bottom:14px"><div style="font-size:2rem">🎉</div><h3 style="font-size:1rem;margin-top:8px">${n}</h3></div><div style="background:#0a1500;border:1px solid #1a3500;border-radius:11px;padding:14px;margin-bottom:12px"><div style="font-size:.68rem;color:var(--green);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">🔐 Credenciais de Acesso</div><div class="irow"><span class="ik">Login (Nome)</span><span class="iv" style="color:#fff;font-family:monospace">${n}</span></div><div class="irow"><span class="ik">Senha</span><span class="iv" style="color:var(--yellow);font-family:monospace">${pw}</span></div></div><div class="alert alert-info"><span>📋</span><span>Anote e repasse ao aluno. Ele pode fazer login com o nome ou primeiro nome + senha.</span></div><button class="btn bred bfull mt8" onclick="CM();rAlunos()">✅ Fechar</button>`);
+}
+
+// INSTRUTORES
+function mInst(){
+  const is=DB.instrutores();
+  OM('👨‍🏫 Instrutores',`<button class="btn bred bfull" onclick="fAddInst()">＋ Novo Instrutor</button><div class="mt12">${is.map(u=>{const b=BC[u.faixa]||{l:'—'};const ts=DB.getTurmas().filter(t=>t.instrutorId===u.id);const isOnl=RT.isOnline(u.id);return`<div class="ucard" style="margin-bottom:9px;border-left:3px solid ${isOnl?'var(--online)':'var(--green)'}"><div class="uctop"><div style="position:relative">${av(u,42)}${isOnl?'<div style="position:absolute;bottom:1px;right:1px;width:10px;height:10px;border-radius:50%;background:var(--online);border:2px solid var(--card)"></div>':''}</div><div class="ucinfo"><div class="ucnome">${u.nome} ${isOnl?'<span style="color:var(--online);font-size:.64rem">● Online</span>':''}</div><div class="ucmeta">${bh(u.faixa,u.grau||0,24,10)}<span>Faixa ${b.l}</span></div><div class="ucmeta" style="font-size:.63rem;background:#0a1500;border:1px solid #1a3500;border-radius:6px;padding:2px 6px">🔐 login: <strong>${u.username||u.nome.toLowerCase()}</strong> · senha: <strong style="color:var(--yellow)">${u.senha}</strong></div></div></div><div class="ucacts"><button class="btn boutl bsm" onclick="vMember('${u.id}')">👁️</button><button class="btn bmut bsm" onclick="CM();fEP('${u.id}')">✏️</button><button class="btn bgrn bsm bico" onclick="window.open('https://wa.me/55${(u.telefone||'').replace(/\D/g,'')}','_blank')">📲</button><button class="btn bmut bsm bico" onclick="dInst('${u.id}')">🗑️</button></div></div>`;}).join('')}${is.length===0?'<div class="empty"><p>Nenhum instrutor.</p></div>':''}</div>`);
+}
+function fAddInst(){OM('➕ Novo Instrutor',`
+  <div class="linfo" style="display:block">O instrutor entrará com o nome dele + a senha que você definir</div>
+  <div class="form-section"><div class="form-section-lbl">👤 Dados</div></div>
+  <div class="fg"><label>Nome Completo *</label><input id="ni-n" placeholder="Nome completo"/></div>
+  <div class="fr"><div class="fg"><label>Nascimento</label><input type="date" id="ni-b"/></div><div class="fg"><label>Telefone</label><input id="ni-t" type="tel"/></div></div>
+  <div class="fg"><label>E-mail</label><input id="ni-e" type="email"/></div>
+  <div class="fg"><label>Bio / Apresentação</label><textarea id="ni-bio" placeholder="Especialidade..."></textarea></div>
+  <div class="form-section"><div class="form-section-lbl">🥋 Jiu-Jitsu</div></div>
+  <div class="fr"><div class="fg"><label>Faixa</label><select id="ni-f">${Object.entries(BC).map(([k,v])=>`<option value="${k}">Faixa ${v.l}</option>`).join('')}</select></div><div class="fg"><label>Grau</label><select id="ni-g"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div></div>
+  <div class="fr"><div class="fg"><label>Início na Faixa</label><input type="date" id="ni-if" value="${new Date().toISOString().slice(0,10)}"/></div><div class="fg"><label>Início no JJ</label><input type="date" id="ni-ij" value="${new Date().toISOString().slice(0,10)}"/></div></div>
+  <div class="form-section"><div class="form-section-lbl">🔐 Acesso</div></div>
+  <div class="fg"><label>Senha para o Instrutor *</label><input type="text" id="ni-pw" placeholder="Ex: inst2024"/></div>
+  <button class="btn bred bfull mt12" onclick="svAddInst()">✅ Cadastrar</button>
+`);}
+function svAddInst(){
+  const n=document.getElementById('ni-n').value.trim(),pw=document.getElementById('ni-pw').value.trim();
+  if(!n||!pw||pw.length<3){toast('Nome e senha obrigatórios','err');return;}
+  const us=DB.getUsers();
+  const nNorm=genUsername(n);
+  if(us.find(x=>x.tipo==='instrutor'&&genUsername(x.nome)===nNorm)){toast('Instrutor com este nome já existe','err');return;}
+  us.push({id:DB.uid(),tipo:'instrutor',nome:n,username:nNorm,senha:pw,foto:null,telefone:document.getElementById('ni-t').value.trim(),email:document.getElementById('ni-e').value.trim(),dataNascimento:document.getElementById('ni-b').value,faixa:document.getElementById('ni-f').value||'branca',grau:parseInt(document.getElementById('ni-g').value)||0,dataInicioFaixa:document.getElementById('ni-if').value,dataInicioJJ:document.getElementById('ni-ij').value,bio:document.getElementById('ni-bio').value.trim(),instagram:'',status:'ativo',turmaIds:[]});
+  DB.saveUsers(us);
+  CM();toast('✅ Instrutor cadastrado!');
+  OM('✅ Instrutor Cadastrado!',`<div style="text-align:center;margin-bottom:14px"><div style="font-size:2rem">👨‍🏫</div><h3 style="font-size:1rem;margin-top:8px">${n}</h3></div><div style="background:#0a1500;border:1px solid #1a3500;border-radius:11px;padding:14px"><div style="font-size:.68rem;color:var(--green);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">🔐 Credenciais</div><div class="irow"><span class="ik">Login (Nome)</span><span class="iv" style="color:#fff;font-family:monospace">${n}</span></div><div class="irow"><span class="ik">Senha</span><span class="iv" style="color:var(--yellow);font-family:monospace">${pw}</span></div></div><button class="btn bred bfull mt12" onclick="CM();mInst()">✅ Fechar</button>`);
+}
+function dInst(id){if(id==='u_mestre'){toast('Não é possível excluir o Mestre','err');return;}if(!confirm('Excluir instrutor?'))return;DB.saveUsers(DB.getUsers().filter(u=>u.id!==id));toast('✅ Removido');mInst();}
+
+// ══════════════════════════════════════════════════════════
+// TURMAS
+// ══════════════════════════════════════════════════════════
+function rTurmas(){
+  let ts=DB.getTurmas();
+  if(CU?.tipo==='instrutor')ts=ts.filter(t=>t.instrutorId===CU.id);
+  document.getElementById('cTur').innerHTML=`<div class="stitle">🥋 Turmas${isAdmin()?'<button class="ab" onclick="fAddTurma()">＋</button>':''}</div>${ts.map(t=>cardTurma(t)).join('')}${ts.length===0?'<div class="empty"><div class="ei">🥋</div><p>Nenhuma turma.</p></div>':''}`;
+}
+function cardTurma(t){
+  const inst=DB.byId(t.instrutorId),als=t.alunoIds.map(id=>DB.byId(id)).filter(Boolean);
+  const canEdit=CU?.tipo==='mestre'||(CU?.tipo==='instrutor'&&t.instrutorId===CU?.id);
+  return`<div class="tcard" style="border-left:4px solid ${t.cor||'var(--red)'}">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:7px">
+      <div><div class="tcnome">${t.nome}</div><div class="tcinst">👨‍🏫 ${inst?.nome||'—'} · ${t.tipo}</div></div>
+      <span style="font-size:.78rem;color:${t.cor||'var(--red)'};font-weight:700">${als.length} aluno(s)</span>
+    </div>
+    <div style="font-size:.7rem;color:var(--muted);margin-bottom:9px">${(t.horarios||[]).map(h=>`📅 ${h.dia} ${h.ini}–${h.fim}`).join(' · ')||'<em style="color:#333">Sem horário</em>'}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:9px">${als.slice(0,6).map(a=>`<span style="font-size:.65rem;background:#181818;border:1px solid #252525;border-radius:20px;padding:2px 7px;${RT.isOnline(a.id)?'border-color:var(--online)':''}">${a.nome.split(' ')[0]}${RT.isOnline(a.id)?'●':''}</span>`).join('')}${als.length>6?`<span style="font-size:.65rem;color:var(--muted)">+${als.length-6}</span>`:''}</div>
+    ${canEdit?`<div style="display:flex;gap:5px;flex-wrap:wrap">
+      <button class="btn bmut bsm" onclick="gerTurma('${t.id}')">👥 Alunos</button>
+      <button class="btn bmut bsm" onclick="regFreq('${t.id}')">✅ Freq Hoje</button>
+      <button class="btn bblue bsm" onclick="vFreqTurma('${t.id}')">📋 Lista Freq</button>
+      <button class="btn bred bsm" onclick="fHorTurma('${t.id}')">🕐 Horários</button>
+      ${CU?.tipo==='mestre'?`<button class="btn boutl bsm" onclick="fEditTurma('${t.id}')">✏️</button><button class="btn bmut bsm bico" onclick="dTurma('${t.id}')">🗑️</button>`:''}
+    </div>`:''}
+  </div>`;
+}
+function fAddTurma(){const is=DB.instrutores();OM('➕ Nova Turma',`<div class="fg"><label>Nome *</label><input id="nt-n" placeholder="Ex: Adulto — Noturno"/></div><div class="fg"><label>Tipo</label><select id="nt-tp"><option value="adulto">Adulto</option><option value="kids">Kids</option><option value="competicao">Competição</option><option value="fundamentos">Fundamentos</option></select></div><div class="fg"><label>Instrutor</label><select id="nt-i">${is.map(i=>`<option value="${i.id}">${i.nome}</option>`).join('')}</select></div><div class="fg"><label>Cor</label><input type="color" id="nt-c" value="#cc0000"/></div><button class="btn bred bfull mt12" onclick="svAddTurma()">✅ Criar</button>`);}
+function svAddTurma(){const n=document.getElementById('nt-n').value.trim();if(!n){toast('Informe o nome','err');return;}const ts=DB.getTurmas();ts.push({id:DB.uid(),nome:n,instrutorId:document.getElementById('nt-i').value,tipo:document.getElementById('nt-tp').value,cor:document.getElementById('nt-c').value,alunoIds:[],horarios:[]});DB.saveTurmas(ts);CM();toast('✅ Criada!');rTurmas();}
+function fEditTurma(tid){const t=DB.byTid(tid);if(!t)return;const is=DB.instrutores();OM('✏️ Editar Turma',`<div class="fg"><label>Nome</label><input id="et-n" value="${t.nome}"/></div><div class="fg"><label>Tipo</label><select id="et-tp"><option value="adulto" ${t.tipo==='adulto'?'selected':''}>Adulto</option><option value="kids" ${t.tipo==='kids'?'selected':''}>Kids</option><option value="competicao" ${t.tipo==='competicao'?'selected':''}>Competição</option></select></div><div class="fg"><label>Instrutor</label><select id="et-i">${is.map(i=>`<option value="${i.id}" ${i.id===t.instrutorId?'selected':''}>${i.nome}</option>`).join('')}</select></div><div class="fg"><label>Cor</label><input type="color" id="et-c" value="${t.cor||'#cc0000'}"/></div><button class="btn bred bfull mt12" onclick="svEditTurma('${tid}')">💾 Salvar</button>`);}
+function svEditTurma(tid){const ts=DB.getTurmas();const i=ts.findIndex(t=>t.id===tid);if(i<0)return;ts[i].nome=document.getElementById('et-n').value.trim()||ts[i].nome;ts[i].tipo=document.getElementById('et-tp').value;ts[i].instrutorId=document.getElementById('et-i').value;ts[i].cor=document.getElementById('et-c').value;DB.saveTurmas(ts);CM();toast('✅ Atualizada!');rTurmas();}
+function dTurma(id){if(!confirm('Excluir turma?'))return;DB.saveTurmas(DB.getTurmas().filter(t=>t.id!==id));toast('✅ Excluída');rTurmas();}
+function gerTurma(tid){const t=DB.byTid(tid);if(!t)return;const als=DB.alunos();OM('👥 '+t.nome,`<div style="font-size:.78rem;color:var(--muted);margin-bottom:12px">Marque os alunos:</div>${als.map(a=>`<div class="chkrow"><div class="chkbox ${t.alunoIds.includes(a.id)?'ck':''}" id="cb-${a.id}" onclick="togA('${tid}','${a.id}')">${t.alunoIds.includes(a.id)?'✓':''}</div><div class="cn">${a.nome}</div><div style="font-size:.68rem;color:var(--muted)">Faixa ${BC[a.faixa]?.l||'—'}</div></div>`).join('')}${als.length===0?'<div class="empty"><p>Nenhum aluno.</p></div>':''}<button class="btn bred bfull mt16" onclick="CM();toast('✅ Salvo!')">✅ Confirmar</button>`);}
+function togA(tid,aid){const ts=DB.getTurmas();const i=ts.findIndex(t=>t.id===tid);if(i<0)return;const ai=ts[i].alunoIds.indexOf(aid);if(ai>=0)ts[i].alunoIds.splice(ai,1);else ts[i].alunoIds.push(aid);DB.saveTurmas(ts);const cb=document.getElementById('cb-'+aid);if(cb){const ck=ts[i].alunoIds.includes(aid);cb.className='chkbox'+(ck?' ck':'');cb.textContent=ck?'✓':'';};}
+function regFreq(tid){FT=tid;GT('frequencia');}
+
+// Lista completa de frequência da turma
+function vFreqTurma(tid){
+  const t=DB.byTid(tid);if(!t)return;
+  const als=t.alunoIds.map(id=>DB.byId(id)).filter(Boolean);
+  const ps=DB.getPres().filter(p=>p.turmaId===tid);
+  const hoje=new Date().toISOString().slice(0,10);
+  const n=new Date();
+  // Stats gerais
+  const totalTreinos=[...new Set(ps.map(p=>p.data))].length;
+  const presHoje=ps.filter(p=>p.data===hoje).length;
+  const mesFiltro=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}`;
+  // Construir tabela
+  function buildTable(mesF){
+    const [y,m]=mesF.split('-').map(Number);
+    const diasMes=ps.filter(p=>p.data.startsWith(mesF));
+    const datasUnicas=[...new Set(diasMes.map(p=>p.data))].sort();
+    let rows=als.map(a=>{
+      const total=ps.filter(p=>p.alunoId===a.id).length;
+      const totalMes=diasMes.filter(p=>p.alunoId===a.id).length;
+      const pct=datasUnicas.length?Math.round(totalMes/datasUnicas.length*100):0;
+      const presColor=pct>=80?'var(--green)':pct>=50?'var(--yellow)':'#ff6b6b';
+      return `<div style="background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:6px">
+        <div style="display:flex;align-items:center;gap:9px;margin-bottom:7px">
+          ${av(a,34)}
+          <div style="flex:1;min-width:0">
+            <div style="font-weight:700;font-size:.84rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${a.nome}</div>
+            <div style="font-size:.65rem;color:var(--muted);margin-top:1px">Total geral: ${total} treinos · Mês: ${totalMes}/${datasUnicas.length}</div>
+          </div>
+          <div style="text-align:right;flex-shrink:0">
+            <div style="font-size:1.1rem;font-weight:900;color:${presColor}">${pct}%</div>
+            <div style="font-size:.6rem;color:var(--muted)">presença</div>
+          </div>
+        </div>
+        <div style="background:#111;border-radius:6px;height:6px;overflow:hidden">
+          <div style="height:100%;border-radius:6px;background:${presColor};width:${pct}%"></div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:7px">${datasUnicas.map(d=>{
+          const presente=ps.some(p=>p.alunoId===a.id&&p.data===d);
+          const dd=new Date(d+'T12:00').getDate();
+          return `<span style="width:26px;height:26px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:700;background:${presente?'var(--green)':'#1a1a1a'};color:${presente?'#000':'var(--muted)'}">${dd}</span>`;
+        }).join('')}${datasUnicas.length===0?'<span style="font-size:.68rem;color:var(--muted)">Sem treinos no mês</span>':''}</div>
+      </div>`;
+    }).join('');
+    return rows||'<div class="empty"><p>Nenhum aluno na turma.</p></div>';
+  }
+  const meses=[];
+  for(let i=0;i<6;i++){const d=new Date();d.setMonth(d.getMonth()-i);meses.push(`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`);}
+  OM('📋 Frequência — '+t.nome,
+    `<div style="display:flex;gap:8px;margin-bottom:14px">
+      <div style="flex:1;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center">
+        <div style="font-size:1.4rem;font-weight:900;color:var(--red)">${als.length}</div>
+        <div style="font-size:.62rem;color:var(--muted)">Alunos</div>
+      </div>
+      <div style="flex:1;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center">
+        <div style="font-size:1.4rem;font-weight:900;color:var(--green)">${totalTreinos}</div>
+        <div style="font-size:.62rem;color:var(--muted)">Dias de Treino</div>
+      </div>
+      <div style="flex:1;background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center">
+        <div style="font-size:1.4rem;font-weight:900;color:var(--yellow)">${presHoje}</div>
+        <div style="font-size:.62rem;color:var(--muted)">Hoje</div>
+      </div>
+    </div>
+    <div class="fg"><label>📅 Mês</label><select id="frq-mes" onchange="document.getElementById('frq-rows').innerHTML=vFreqTurmaRows('${tid}',this.value)">${meses.map(m=>{const[y,mo]=m.split('-');return`<option value="${m}">${MESES[parseInt(mo)-1]}/${y}</option>`;}).join('')}</select></div>
+    <div id="frq-rows">${buildTable(mesFiltro)}</div>
+    <button class="btn bred bfull mt12" onclick="regFreq('${tid}');CM()">✅ Registrar Presença de Hoje</button>
+  `);
+}
+function vFreqTurmaRows(tid,mesF){
+  const t=DB.byTid(tid);if(!t)return'';
+  const als=t.alunoIds.map(id=>DB.byId(id)).filter(Boolean);
+  const ps=DB.getPres().filter(p=>p.turmaId===tid);
+  const diasMes=ps.filter(p=>p.data.startsWith(mesF));
+  const datasUnicas=[...new Set(diasMes.map(p=>p.data))].sort();
+  return als.map(a=>{
+    const total=ps.filter(p=>p.alunoId===a.id).length;
+    const totalMes=diasMes.filter(p=>p.alunoId===a.id).length;
+    const pct=datasUnicas.length?Math.round(totalMes/datasUnicas.length*100):0;
+    const presColor=pct>=80?'var(--green)':pct>=50?'var(--yellow)':'#ff6b6b';
+    return `<div style="background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:6px">
+      <div style="display:flex;align-items:center;gap:9px;margin-bottom:7px">
+        ${av(a,34)}<div style="flex:1;min-width:0">
+          <div style="font-weight:700;font-size:.84rem">${a.nome}</div>
+          <div style="font-size:.65rem;color:var(--muted)">Total: ${total} · Mês: ${totalMes}/${datasUnicas.length}</div>
+        </div>
+        <div style="text-align:right"><div style="font-size:1.1rem;font-weight:900;color:${presColor}">${pct}%</div></div>
+      </div>
+      <div style="background:#111;border-radius:6px;height:6px;overflow:hidden"><div style="height:100%;border-radius:6px;background:${presColor};width:${pct}%"></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:7px">${datasUnicas.map(d=>{
+        const presente=ps.some(p=>p.alunoId===a.id&&p.data===d);
+        const dd=new Date(d+'T12:00').getDate();
+        return `<span style="width:26px;height:26px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:700;background:${presente?'var(--green)':'#1a1a1a'};color:${presente?'#000':'var(--muted)'}">${dd}</span>`;
+      }).join('')}${datasUnicas.length===0?'<span style="font-size:.68rem;color:var(--muted)">Sem treinos</span>':''}</div>
+    </div>`;
+  }).join('')||'<div class="empty"><p>Nenhum aluno.</p></div>';}
+function fHorTurma(tid){const t=DB.byTid(tid);if(!t)return;OM('🕐 Horários — '+t.nome,`<div id="ht-list">${(t.horarios||[]).map((h,i)=>`<div class="sch-slot"><div><div class="sch-name">${h.dia}</div><div class="sch-time">${h.ini} – ${h.fim}</div></div><div style="display:flex;gap:5px"><button class="btn boutl bsm bico" onclick="fEditHorT('${tid}',${i})">✏️</button><button class="btn bmut bsm bico" onclick="dHorT('${tid}',${i})">🗑️</button></div></div>`).join('')}${(t.horarios||[]).length===0?'<div style="color:var(--muted);font-size:.76rem;margin-bottom:10px">Nenhum horário.</div>':''}</div><div class="sep"></div><div class="fg"><label>Dia</label><select id="htd">${DIAS.map(d=>`<option>${d}</option>`).join('')}</select></div><div class="fr"><div class="fg"><label>Início</label><input type="time" id="hti" value="19:00"/></div><div class="fg"><label>Fim</label><input type="time" id="htf" value="20:30"/></div></div><button class="btn bred bfull" onclick="addHorT('${tid}')">＋ Adicionar</button>`);}
+function addHorT(tid){const ts=DB.getTurmas();const i=ts.findIndex(t=>t.id===tid);if(i<0)return;if(!ts[i].horarios)ts[i].horarios=[];ts[i].horarios.push({dia:document.getElementById('htd').value,ini:document.getElementById('hti').value,fim:document.getElementById('htf').value});DB.saveTurmas(ts);toast('✅ Adicionado');fHorTurma(tid);}
+function fEditHorT(tid,idx){const t=DB.byTid(tid);const h=t?.horarios[idx];if(!h)return;OM('✏️ Editar Horário',`<div class="fg"><label>Dia</label><select id="etd">${DIAS.map(d=>`<option ${d===h.dia?'selected':''}>${d}</option>`).join('')}</select></div><div class="fr"><div class="fg"><label>Início</label><input type="time" id="eti" value="${h.ini}"/></div><div class="fg"><label>Fim</label><input type="time" id="etf" value="${h.fim}"/></div></div><button class="btn bred bfull mt12" onclick="svEditHorT('${tid}',${idx})">💾 Salvar</button>`);}
+function svEditHorT(tid,idx){const ts=DB.getTurmas();const i=ts.findIndex(t=>t.id===tid);if(i<0)return;ts[i].horarios[idx]={dia:document.getElementById('etd').value,ini:document.getElementById('eti').value,fim:document.getElementById('etf').value};DB.saveTurmas(ts);toast('✅ Atualizado');fHorTurma(tid);}
+function dHorT(tid,idx){const ts=DB.getTurmas();const i=ts.findIndex(t=>t.id===tid);if(i<0)return;ts[i].horarios.splice(idx,1);DB.saveTurmas(ts);toast('✅ Removido');fHorTurma(tid);}
+
+// ══════════════════════════════════════════════════════════
+// FREQUÊNCIA
+// ══════════════════════════════════════════════════════════
+function rFreq(){
+  if(CU?.tipo==='aluno'){rFreqAluno(CU.id);return;}
+  let ts=DB.getTurmas();
+  if(CU?.tipo==='instrutor')ts=ts.filter(t=>t.instrutorId===CU.id);
+  if(!FT&&ts.length>0)FT=ts[0].id;
+  const t=DB.byTid(FT),hoje=new Date().toISOString().slice(0,10);
+  const ps=DB.getPres().filter(p=>p.turmaId===FT);
+  const pH=ps.filter(p=>p.data===hoje).map(p=>p.alunoId);
+  const als=t?(t.alunoIds.map(id=>DB.byId(id)).filter(Boolean)):[];
+  document.getElementById('cFrq').innerHTML=`<div class="stitle">✅ Frequência</div><div class="fg"><label>Turma</label><select id="fsel" onchange="FT=this.value;rFreq()">${ts.map(x=>`<option value="${x.id}" ${x.id===FT?'selected':''}>${x.nome}</option>`).join('')}</select></div>${t?`<div class="stitle mt8">📅 Hoje — ${new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'2-digit'})}&nbsp;<span style="font-size:.72rem;font-weight:400;color:var(--muted)">${pH.length}/${als.length}</span></div>${als.map(a=>`<div class="chkrow"><div class="chkbox ${pH.includes(a.id)?'ck':''}" id="pck-${a.id}" onclick="tgP('${FT}','${a.id}','${hoje}')">${pH.includes(a.id)?'✓':''}</div><div style="display:flex;align-items:center;gap:8px;flex:1"><div style="position:relative">${av(a,30)}${RT.isOnline(a.id)?'<div style="position:absolute;bottom:0;right:0;width:8px;height:8px;border-radius:50%;background:var(--online);border:1px solid var(--card)"></div>':''}</div><span class="cn">${a.nome}</span></div><span style="font-size:.67rem;color:var(--muted)">${ps.filter(p=>p.alunoId===a.id).length} treinos</span></div>`).join('')}${als.length===0?'<div class="empty" style="padding:14px"><p>Nenhum aluno. Vá em Turmas → 👥 Alunos</p></div>':''}`:'<div class="empty"><p>Selecione uma turma.</p></div>'}`;
+}
+function tgP(tid,aid,data){const ps=DB.getPres();const i=ps.findIndex(p=>p.turmaId===tid&&p.alunoId===aid&&p.data===data);if(i>=0)ps.splice(i,1);else ps.push({id:DB.uid(),turmaId:tid,alunoId:aid,data,por:CU?.id||''});DB.savePres(ps);const ck=ps.some(p=>p.turmaId===tid&&p.alunoId===aid&&p.data===data);const el=document.getElementById('pck-'+aid);if(el){el.className='chkbox'+(ck?' ck':'');el.textContent=ck?'✓':'';}toast(ck?'✅ Presença registrada':'📌 Removida');}
+function rFreqAluno(id){const u=DB.byId(id)||CU;const ps=DB.getPres().filter(p=>p.alunoId===id).sort((a,b)=>b.data.localeCompare(a.data));const n=new Date();const mes=ps.filter(p=>{const d=new Date(p.data);return d.getMonth()===n.getMonth()&&d.getFullYear()===n.getFullYear();}).length;document.getElementById('cFrq').innerHTML=`<div class="stitle">✅ Minha Frequência</div><div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${ps.length}</div><div class="sl">Total</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${mes}</div><div class="sl">Esse mês</div></div><div class="stbox"><div class="sn" style="color:var(--yellow)">${Math.max(0,Math.round(ps.length/Math.max(1,Math.ceil(yrs(u?.dataInicioJJ||new Date().toISOString())*12))))}</div><div class="sl">Média/mês</div></div></div><div class="stitle">📅 Histórico</div><div class="fhist">${ps.length===0?'<div style="text-align:center;padding:16px;color:var(--muted)">Nenhum treino registrado.</div>':ps.slice(0,30).map(p=>{const t=DB.byTid(p.turmaId);return`<div class="frow"><span>✅ ${fdl(p.data)}</span><span style="color:var(--muted)">${t?.nome||'Treino'}</span></div>`;}).join('')}</div>`;}
+
+// ══════════════════════════════════════════════════════════
+// MENSALIDADES
+// ══════════════════════════════════════════════════════════
+function rMens(){if(CU?.tipo==='aluno')rMensA(CU.id);else rMensAdm();}
+function rMensAdm(){
+  const als=DB.alunos().filter(a=>a.status==='ativo');const td=DB.getMens();const{mes,ano}=nMes();
+  const pagas=td.filter(m=>m.status==='pago'&&m.mes===mes&&m.ano===ano).length;
+  document.getElementById('cMen').innerHTML=`<div class="stitle">💰 Mensalidades — ${MESES[mes-1]}/${ano}</div><div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${als.length}</div><div class="sl">Alunos</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${pagas}</div><div class="sl">Pagas</div></div><div class="stbox"><div class="sn" style="color:var(--yellow)">${als.length-pagas}</div><div class="sl">Pendentes</div></div></div>${als.map(a=>{const m=td.find(x=>x.alunoId===a.id&&x.mes===mes&&x.ano===ano);const st=m?.status||'pendente';const cl={pago:'bpag',pendente:'bpen',atrasado:'batd'}[st];const lb={pago:'✅ Pago',pendente:'⏳ Pendente',atrasado:'❌ Atrasado'}[st];return`<div class="mcard"><div><div class="mmes">${a.nome.split(' ').slice(0,2).join(' ')}</div><div class="mval">${a.plano||'—'}</div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><span class="bdg ${cl}">${lb}</span>${st!=='pago'?`<button class="btn bgrn bsm" onclick="mPago('${a.id}',${mes},${ano})">✓ Pago</button>`:''}</div></div>`;}).join('')}${als.length===0?'<div class="empty"><div class="ei">💰</div><p>Nenhum aluno ativo.</p></div>':''}<div style="display:flex;gap:7px;margin-top:12px"><button class="btn bred" style="flex:1" onclick="gTdos()">🔄 Gerar Mês</button><button class="btn bylw" style="flex:1" onclick="relFin()">📊 Relatório</button></div>`;
+}
+function rMensA(id){const u=DB.byId(id)||CU;const ms=DB.getMens().filter(m=>m.alunoId===id).sort((a,b)=>a.ano!==b.ano?b.ano-a.ano:b.mes-a.mes);const{mes:cm,ano:ca}=nMes();const at=ms.filter(m=>m.status!=='pago'&&(m.ano<ca||(m.ano===ca&&m.mes<cm)));document.getElementById('cMen').innerHTML=`<div class="stitle">💰 Minhas Mensalidades</div>${at.length?`<div class="alert alert-red"><span>⚠️</span><span>${at.length} mensalidade(s) em atraso!</span></div>`:''}<div class="card" style="margin-bottom:12px"><div class="irow"><span class="ik">Plano</span><span class="iv" style="color:var(--red)">${u?.plano||'—'}</span></div></div>${ms.map(m=>{const cl={pago:'bpag',pendente:'bpen',atrasado:'batd'}[m.status]||'bpen';const lb={pago:'✅ Pago',pendente:'⏳ Pendente',atrasado:'❌ Atrasado'}[m.status]||'⏳';return`<div class="mcard"><div><div class="mmes">${MESES[m.mes-1]} / ${m.ano}</div></div><span class="bdg ${cl}">${lb}</span></div>`;}).join('')}${ms.length===0?'<div class="empty"><div class="ei">💰</div><p>Nenhuma mensalidade.</p></div>':''}<div style="margin-top:14px;text-align:center;font-size:.73rem;color:var(--muted)">Dúvidas? <a href="https://wa.me/${DB.getCfg().wa}" target="_blank" style="color:var(--green)">WhatsApp 📲</a></div>`;}
+function mPago(aid,mes,ano){const ms=DB.getMens();const i=ms.findIndex(m=>m.alunoId===aid&&m.mes===mes&&m.ano===ano);if(i>=0){ms[i].status='pago';ms[i].dataPgto=new Date().toISOString().slice(0,10);}else ms.push({id:DB.uid(),alunoId:aid,mes,ano,status:'pago',dataPgto:new Date().toISOString().slice(0,10)});DB.saveMens(ms);toast('✅ Pagamento registrado!');rMens();}
+function gM(aid){const{mes,ano}=nMes();const ms=DB.getMens();if(!ms.find(m=>m.alunoId===aid&&m.mes===mes&&m.ano===ano)){const u=DB.byId(aid);ms.push({id:DB.uid(),alunoId:aid,mes,ano,status:'pendente',dataPgto:null,plano:u?.plano||''});DB.saveMens(ms);}}
+function gTdos(){DB.alunos().filter(a=>a.status==='ativo').forEach(a=>gM(a.id));toast('✅ Geradas!');rMens();}
+function relFin(){let html='';for(let i=0;i<6;i++){const d=new Date();d.setMonth(d.getMonth()-i);const m=d.getMonth()+1,a=d.getFullYear();const mm=DB.getMens().filter(x=>x.mes===m&&x.ano===a);const pg=mm.filter(x=>x.status==='pago').length,pn=mm.filter(x=>x.status!=='pago').length;html+=`<div class="rpt-row"><span>${MESES[m-1]}/${a}</span><span>${pg?`<span style="color:var(--green)">✅${pg}</span> `:''} ${pn?`<span style="color:var(--yellow)">⏳${pn}</span>`:''}</span></div>`;}OM('📊 Relatório',`<div class="fhist">${html}</div>`);}
+
+// ══════════════════════════════════════════════════════════
+// GRADUAÇÕES
+// ══════════════════════════════════════════════════════════
+const CBJJ_HTML=()=>`<div class="card mt8"><div style="font-weight:700;margin-bottom:9px;color:var(--red)">🥋 Adulto (16+)</div>${[{f:'branca',n:'azul',mi:16,ma:'2 anos'},{f:'azul',n:'roxa',mi:16,ma:'2 anos'},{f:'roxa',n:'marrom',mi:16,ma:'1,5 ano'},{f:'marrom',n:'preta',mi:19,ma:'1 ano'}].map(r=>`<div style="display:flex;align-items:center;gap:8px;margin-bottom:7px">${bh(r.f,0,30,11)}<span>→</span>${bh(r.n,0,30,11)}<div style="font-size:.67rem;color:var(--muted)">Min ${r.mi}a · ${r.ma}</div></div>`).join('')}</div><div class="card mt8"><div style="font-weight:700;margin-bottom:9px;color:#1565c0">👦 Kids (4–15)</div>${[{f:'branca',n:'amarela',mi:4,ma:'1 ano'},{f:'amarela',n:'laranja',mi:5,ma:'1 ano'},{f:'laranja',n:'verde',mi:7,ma:'1 ano'}].map(r=>`<div style="display:flex;align-items:center;gap:8px;margin-bottom:7px">${bh(r.f,0,30,11)}<span>→</span>${bh(r.n,0,30,11)}<div style="font-size:.67rem;color:var(--muted)">Min ${r.mi}a · ${r.ma}</div></div>`).join('')}</div>`;
+function rGrad(){if(CU?.tipo==='aluno')rGradA(CU);else if(isAdmin())rGradAdm();else document.getElementById('cGrd').innerHTML=`<div class="stitle">🏅 Faixas CBJJ</div>${CBJJ_HTML()}`;}
+function rGradA(u){const g=cG(u),b=BC[u.faixa]||{l:'—'};document.getElementById('cGrd').innerHTML=`<div class="stitle">🏅 Minha Graduação</div><div class="gcard"><div style="display:flex;align-items:center;gap:11px;margin-bottom:12px">${bh(u.faixa,u.grau||0,52,18)}<div><div style="font-weight:700">Faixa ${b.l} — ${u.grau||0} grau(s)</div><div style="font-size:.69rem;color:var(--muted);margin-top:2px">Na faixa há ${yrs(u.dataInicioFaixa).toFixed(1)}a</div></div></div>${g?.prox?`<div style="border-top:1px solid var(--border);padding-top:11px"><div style="font-size:.68rem;color:var(--muted);margin-bottom:7px">PRÓXIMA: ${g.nl}</div><div class="pbar"><div class="pfill" style="width:${g.pct}%;background:${g.cor}"></div></div><div style="font-size:.66rem;color:var(--muted);margin-top:3px">${g.pct.toFixed(0)}% ${g.ok?'· <span style="color:var(--green)">✅ Elegível!</span>':''}</div></div>`:`<div style="text-align:center;padding:10px;color:var(--green);font-weight:700">🏆 Faixa máxima!</div>`}</div><div class="stitle mt12">📖 Regras CBJJ</div>${CBJJ_HTML()}`;}
+function rGradAdm(){const als=DB.alunos().filter(a=>a.status==='ativo');const el=als.filter(a=>cG(a)?.ok);document.getElementById('cGrd').innerHTML=`<div class="stitle">🏅 Graduações</div><div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${als.length}</div><div class="sl">Ativos</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${el.length}</div><div class="sl">Elegíveis</div></div><div class="stbox"><div class="sn" style="color:var(--yellow)">${als.length-el.length}</div><div class="sl">Progresso</div></div></div>${el.length?`<div class="alert alert-ok"><span>🏅</span><span>${el.length} aluno(s) prontos para graduar!</span></div>${el.map(a=>{const g=cG(a);return`<div class="card" style="margin-bottom:7px;border-left:4px solid ${g.cor}"><div style="display:flex;align-items:center;gap:9px">${av(a,34)}<div style="flex:1"><div style="font-weight:700;font-size:.86rem">${a.nome}</div><div style="font-size:.68rem;color:var(--muted)">Faixa ${BC[a.faixa]?.l} → ${g.nl}</div></div><button class="btn bgrn bsm" onclick="gradA('${a.id}')">🎖️ Graduar</button></div></div>`;}).join('')}`:''}${als.map(a=>{const g=cG(a),b=BC[a.faixa]||{l:'—'};return`<div class="card" style="margin-bottom:6px"><div style="display:flex;align-items:center;gap:9px">${av(a,32)}<div style="flex:1"><div style="font-weight:700;font-size:.84rem">${a.nome}</div><div style="display:flex;align-items:center;gap:4px;margin-top:3px">${bh(a.faixa,a.grau||0,24,10)}<span style="font-size:.65rem;color:var(--muted)">Faixa ${b.l} · ${yrs(a.dataInicioFaixa).toFixed(1)}a</span></div>${g?.pct!==undefined?`<div class="pbar"><div class="pfill" style="width:${g.pct}%;background:${g.cor||'var(--red)'}"></div></div>`:''}</div>${g?.ok?'<span class="bdg bapr" style="font-size:.56rem">✅</span>':''}</div></div>`;}).join('')}${als.length===0?'<div class="empty"><div class="ei">🏅</div><p>Nenhum aluno.</p></div>':''}<div class="stitle mt12">📖 Regras CBJJ</div>${CBJJ_HTML()}`;}
+function gradA(id){const us=DB.getUsers();const i=us.findIndex(u=>u.id===id);if(i<0)return;const g=cG(us[i]);if(!g?.prox){toast('Não elegível','err');return;}if(!confirm(`Graduar ${us[i].nome} para ${g.nl}?`))return;us[i].faixa=g.prox;us[i].grau=0;us[i].dataInicioFaixa=new Date().toISOString().slice(0,10);DB.saveUsers(us);NOTIF.create('graduacao','🎖️ Graduação!',us[i].nome+' recebeu a '+g.nl+'!');toast('🎖️ '+us[i].nome+' graduado!');rGrad();}
+
+// ══════════════════════════════════════════════════════════
+// PERFIL
+// ══════════════════════════════════════════════════════════
+function rPerfil(){
+  if(!CU){document.getElementById('cPrf').innerHTML='<div class="empty"><p>Faça login.</p></div>';return;}
+  vMemberPerfil(CU.id);
+}
+function vMemberPerfil(id){
+  const u=DB.byId(id)||CU;
+  const b=BC[u.faixa]||{l:'—'},ps=DB.getPres().filter(p=>p.alunoId===id);
+  const n=new Date();const mes=ps.filter(p=>{const d=new Date(p.data);return d.getMonth()===n.getMonth()&&d.getFullYear()===n.getFullYear();}).length;
+  const g=cG(u),ms=DB.getMens().filter(m=>m.alunoId===id).sort((a,b)=>a.ano!==b.ano?b.ano-a.ano:b.mes-a.mes);
+  const isOnl=RT.isOnline(u.id);
+  const ts=DB.getTurmas().filter(t=>u.tipo==='instrutor'?t.instrutorId===id:t.alunoIds.includes(id));
+  document.getElementById('cPrf').innerHTML=`
+    <div class="prf-hero">
+      <div style="display:flex;flex-direction:column;align-items:center">
+        <div style="position:relative;display:inline-block">
+          ${u.foto?`<img src="${u.foto}" style="width:90px;height:90px;border-radius:50%;object-fit:cover;border:3px solid var(--red)" alt="">`:
+          `<div style="width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,var(--red),#800000);display:flex;align-items:center;justify-content:center;font-size:2.1rem;font-weight:900;color:#fff;border:3px solid var(--red)">${u.nome.split(' ').map(x=>x[0]).join('').slice(0,2)}</div>`}
+          ${isOnl?`<div style="position:absolute;bottom:3px;right:3px;width:15px;height:15px;border-radius:50%;background:var(--online);border:2px solid #111"></div>`:''}
+        </div>
+        <h2 style="font-size:1rem;font-weight:900;margin-top:9px">${u.nome}</h2>
+        <div style="font-size:.7rem;color:var(--muted);margin-top:2px">${{mestre:'⭐ Mestre da Academia',instrutor:'👨‍🏫 Instrutor',aluno:'🥋 Aluno'}[u.tipo]||''}</div>
+        ${isOnl?`<div style="font-size:.68rem;color:var(--online);margin-top:4px;font-weight:700">● Online agora</div>`:`<div style="font-size:.68rem;color:var(--muted);margin-top:4px">Offline</div>`}
+        <div style="margin-top:8px;display:inline-flex;align-items:center;gap:7px;background:#1a0000;border:1px solid #2a0000;padding:5px 14px;border-radius:20px">${bh(u.faixa,u.grau||0,30,12)}<span style="font-size:.76rem;font-weight:700">Faixa ${b.l}${u.grau?' — '+u.grau+' grau':''}</span></div>
+      </div>
+    </div>
+    <div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${ps.length}</div><div class="sl">Treinos</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${mes}</div><div class="sl">Esse mês</div></div><div class="stbox"><div class="sn" style="color:var(--yellow)">${Math.floor(yrs(u.dataInicioJJ)||0)}</div><div class="sl">Anos JJ</div></div></div>
+    <div class="ptabs">
+      <button class="ptab on" data-tab="dados" onclick="pTab('dados')">👤 Dados</button>
+      ${u.tipo==='aluno'?`<button class="ptab" data-tab="grad" onclick="pTab('grad')">🏅 Graduação</button><button class="ptab" data-tab="freq" onclick="pTab('freq')">📅 Freq</button><button class="ptab" data-tab="mens" onclick="pTab('mens')">💰 Mens</button>`:''}
+    </div>
+    <div id="ptab-dados" class="ptab-content on">
+      <div class="cfg-section"><div class="cfg-head">📋 Dados</div><div class="cfg-body">
+        <div class="irow"><span class="ik">Nome completo</span><span class="iv">${u.nome}</span></div>
+        <div class="irow"><span class="ik">Login (nome)</span><span class="iv" style="font-family:monospace;color:var(--yellow)">${u.nome}</span></div>
+        <div class="irow"><span class="ik">Telefone</span><span class="iv">${u.telefone||'—'}</span></div>
+        <div class="irow"><span class="ik">E-mail</span><span class="iv">${u.email||'—'}</span></div>
+        <div class="irow"><span class="ik">Nascimento</span><span class="iv">${fd(u.dataNascimento)}</span></div>
+        ${u.tipo==='aluno'?`<div class="irow"><span class="ik">Plano</span><span class="iv">${u.plano||'—'}</span></div>`:''}
+        ${ts.length?`<div class="irow"><span class="ik">Turma(s)</span><span class="iv">${ts.map(t=>t.nome).join(', ')}</span></div>`:''}
+        <div class="irow"><span class="ik">Faixa desde</span><span class="iv">${fd(u.dataInicioFaixa)}</span></div>
+        <div class="irow"><span class="ik">Início no JJ</span><span class="iv">${fd(u.dataInicioJJ)}</span></div>
+      </div></div>
+      ${u.bio?`<div class="card mt8" style="font-size:.78rem;color:var(--muted);line-height:1.6">${u.bio}</div>`:''}
+      <div style="display:flex;gap:7px;margin-top:10px">
+        <button class="btn bred" style="flex:1" onclick="fEP('${u.id}')">✏️ Editar Perfil</button>
+        <button class="btn bmut" style="flex:1" onclick="fMudarSenha('${u.id}')">🔐 Senha</button>
+      </div>
+    </div>
+    ${u.tipo==='aluno'?`
+    <div id="ptab-grad" class="ptab-content">
+      <div class="gcard">${g?.prox?`<div style="display:flex;align-items:center;gap:11px;margin-bottom:12px">${bh(u.faixa,u.grau||0,50,17)}<div><div style="font-weight:700">Faixa ${b.l} — ${u.grau||0} grau(s)</div></div></div><div class="pbar"><div class="pfill" style="width:${g.pct}%;background:${g.cor}"></div></div><div style="font-size:.65rem;color:var(--muted);margin-top:3px">${g.pct.toFixed(0)}% ${g.ok?'· <span style="color:var(--green)">✅ Elegível!</span>':''}</div>`:`<div style="text-align:center;padding:14px;color:var(--green);font-weight:700">🏆 Faixa máxima!</div>`}</div>
+      ${CBJJ_HTML()}
+    </div>
+    <div id="ptab-freq" class="ptab-content">
+      <div class="strow"><div class="stbox"><div class="sn" style="color:var(--red)">${ps.length}</div><div class="sl">Total</div></div><div class="stbox"><div class="sn" style="color:var(--green)">${mes}</div><div class="sl">Esse mês</div></div></div>
+      <div class="fhist">${ps.length===0?'<p style="text-align:center;padding:14px;color:var(--muted)">Nenhum treino.</p>':ps.slice(0,30).sort((a,b)=>b.data.localeCompare(a.data)).map(p=>{const t=DB.byTid(p.turmaId);return`<div class="frow"><span>✅ ${fdl(p.data)}</span><span style="color:var(--muted)">${t?.nome||'Treino'}</span></div>`;}).join('')}</div>
+    </div>
+    <div id="ptab-mens" class="ptab-content">
+      <div class="card" style="margin-bottom:11px"><div class="irow"><span class="ik">Plano</span><span class="iv" style="color:var(--red)">${u.plano||'—'}</span></div></div>
+      ${ms.slice(0,8).map(m=>{const cl={pago:'bpag',pendente:'bpen',atrasado:'batd'}[m.status]||'bpen';const lb={pago:'✅ Pago',pendente:'⏳ Pendente',atrasado:'❌ Atrasado'}[m.status]||'⏳';return`<div class="mcard"><div class="mmes">${MESES[m.mes-1]}/${m.ano}</div><span class="bdg ${cl}">${lb}</span></div>`;}).join('')}
+    </div>`:''}
+  `;
+}
+
+// EDITAR PERFIL
+function fEP(uid){
+  const u=DB.byId(uid);if(!u)return;
+  if(!isAdmin()&&uid!==CU?.id){toast('Sem permissão','err');return;}
+  const iAdmin=isAdmin();
+  const cfg=DB.getCfg();
+  OM('✏️ Editar — '+u.nome,`
+    <div class="av-upload">
+      <div id="avpv">${u.foto?`<img src="${u.foto}" style="width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--red);display:block;margin:0 auto" alt="">`:
+      `<div style="width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,var(--red),#800000);display:flex;align-items:center;justify-content:center;font-size:2.1rem;font-weight:900;color:#fff;border:3px solid var(--red);margin:0 auto">${u.nome.split(' ').map(n=>n[0]).join('').slice(0,2)}</div>`}</div>
+      <label class="av-btn">📷 Alterar Foto<input type="file" accept="image/*" style="display:none" onchange="pvFoto(this,'${uid}')"></label>
+    </div>
+    <div class="form-section"><div class="form-section-lbl">👤 Dados Pessoais</div></div>
+    <div class="fg"><label>Nome Completo</label><input id="ep-n" value="${u.nome}"/></div>
+    <div class="fr"><div class="fg"><label>Nascimento</label><input type="date" id="ep-b" value="${u.dataNascimento||''}"/></div><div class="fg"><label>Sexo</label><select id="ep-sx"><option value="">—</option><option ${u.sexo==='Masculino'?'selected':''}>Masculino</option><option ${u.sexo==='Feminino'?'selected':''}>Feminino</option></select></div></div>
+    <div class="fr"><div class="fg"><label>Telefone</label><input id="ep-t" value="${u.telefone||''}"/></div><div class="fg"><label>E-mail</label><input type="email" id="ep-e" value="${u.email||''}"/></div></div>
+    ${(u.tipo==='instrutor'||u.tipo==='mestre')?`<div class="fg"><label>Bio</label><textarea id="ep-bio">${u.bio||''}</textarea></div><div class="fg"><label>Instagram (sem @)</label><input id="ep-ig" value="${u.instagram||''}"/></div>`:''}
+    ${iAdmin?`
+      <div class="form-section"><div class="form-section-lbl">🥋 Jiu-Jitsu</div></div>
+      <div class="fr"><div class="fg"><label>Faixa</label><select id="ep-f">${Object.entries(BC).map(([k,v])=>`<option value="${k}" ${k===u.faixa?'selected':''}>Faixa ${v.l}</option>`).join('')}</select></div><div class="fg"><label>Grau</label><select id="ep-g">${[0,1,2,3,4].map(n=>`<option ${n===(u.grau||0)?'selected':''}>${n}</option>`).join('')}</select></div></div>
+      <div class="fr"><div class="fg"><label>Início na Faixa</label><input type="date" id="ep-if" value="${u.dataInicioFaixa||''}"/></div><div class="fg"><label>Início no JJ</label><input type="date" id="ep-ij" value="${u.dataInicioJJ||''}"/></div></div>
+      ${u.tipo==='aluno'?`<div class="form-section"><div class="form-section-lbl">💳 Plano & Acesso</div></div><div class="fg"><label>Plano</label><select id="ep-pl">${(cfg.planos||[]).map(p=>`<option ${(u.plano||'').includes(p.nome)?'selected':''}>${p.nome} — ${p.preco}</option>`).join('')}</select></div>`:''}
+      <div class="form-section"><div class="form-section-lbl">🔐 Senha do Usuário</div></div>
+      <div class="fg"><label>Nova Senha (deixe em branco para manter)</label><input type="text" id="ep-pw" placeholder="Nova senha..."/></div>
+    `:`
+      <div class="form-section"><div class="form-section-lbl">🔐 Minha Senha</div></div>
+      <div class="fg"><label>Nova Senha</label><input type="password" id="ep-pw" placeholder="Nova senha..."/></div>
+    `}
+    <button class="btn bred bfull mt12" onclick="svPrf('${uid}')">💾 Salvar</button>
+  `);
+}
+function pvFoto(input,uid){const f=input.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{TF={uid,data:e.target.result};const el=document.getElementById('avpv');if(el)el.innerHTML=`<img src="${e.target.result}" style="width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--red);display:block;margin:0 auto" alt="">`;};r.readAsDataURL(f);}
+function svPrf(uid){
+  const us=DB.getUsers();const i=us.findIndex(u=>u.id===uid);if(i<0)return;
+  const u=us[i];
+  u.nome=document.getElementById('ep-n').value.trim()||u.nome;
+  u.username=genUsername(u.nome); // atualiza username ao salvar nome
+  u.dataNascimento=document.getElementById('ep-b').value;
+  u.sexo=document.getElementById('ep-sx')?.value||u.sexo;
+  u.telefone=document.getElementById('ep-t').value.trim();
+  u.email=document.getElementById('ep-e').value.trim();
+  const bio=document.getElementById('ep-bio');if(bio)u.bio=bio.value.trim();
+  const ig=document.getElementById('ep-ig');if(ig)u.instagram=ig.value.trim().replace('@','');
+  const ef=document.getElementById('ep-f'),eg=document.getElementById('ep-g'),ei=document.getElementById('ep-if'),ej=document.getElementById('ep-ij'),epl=document.getElementById('ep-pl');
+  if(ef)u.faixa=ef.value;if(eg)u.grau=parseInt(eg.value)||0;if(ei)u.dataInicioFaixa=ei.value;if(ej)u.dataInicioJJ=ej.value;if(epl)u.plano=epl.value;
+  const pw=document.getElementById('ep-pw')?.value;if(pw&&pw.length>=3)u.senha=pw;
+  if(TF?.uid===uid){u.foto=TF.data;TF=null;}
+  DB.saveUsers(us);if(CU?.id===uid)CU=u;
+  CM();toast('✅ Perfil atualizado!');
+  if(AP==='perfil')rPerfil();else if(AP==='equipe')rEquipe();else if(AP==='alunos')rAlunos();
+  SUI();
+}
+function fMudarSenha(uid){OM('🔐 Alterar Senha',`<div class="fg"><label>Senha Atual (confirmar)</label><input type="password" id="pw-a" placeholder="Senha atual"/></div><div class="fg"><label>Nova Senha *</label><input type="text" id="pw-n" placeholder="Nova senha (mín 3 chars)"/></div><button class="btn bred bfull mt12" onclick="svSenha('${uid}')">🔐 Alterar</button>`);}
+function svSenha(uid){const a=document.getElementById('pw-a').value,n=document.getElementById('pw-n').value;const u=DB.byId(uid);if(!u)return;if(u.senha!==a&&CU?.tipo!=='mestre'){toast('Senha atual incorreta','err');return;}if(n.length<3){toast('Nova senha muito curta','err');return;}const us=DB.getUsers();const i=us.findIndex(x=>x.id===uid);us[i].senha=n;DB.saveUsers(us);if(CU?.id===uid)CU=us[i];CM();toast('✅ Senha alterada!');}
+
+// ══════════════════════════════════════════════════════════
+// ADMIN
+// ══════════════════════════════════════════════════════════
+function rAdmin(){
+  if(!isAdmin()){document.getElementById('cAdm').innerHTML='<div class="empty"><p>Acesso restrito.</p></div>';return;}
+  const iM=CU?.tipo==='mestre';
+  document.getElementById('cAdm').innerHTML=`
+    <div class="stitle">⚙️ Painel Admin</div>
+    <div class="ptabs">
+      <button class="ptab on" data-tab="dash" onclick="admTab('dash')">📊 Dashboard</button>
+      <button class="ptab" data-tab="hors" onclick="admTab('hors')">🗓️ Horários</button>
+      <button class="ptab" data-tab="acad" onclick="admTab('acad')">🏫 Academia</button>
+      <button class="ptab" data-tab="fin" onclick="admTab('fin')">💰 Financeiro</button>
+      <button class="ptab" data-tab="com" onclick="admTab('com')">📢 Comunicados</button>
+      ${iM?`<button class="ptab" data-tab="dados" onclick="admTab('dados')">💾 Dados</button>`:''}
+    </div>
+    <div id="admtab-dash" class="ptab-content on"></div>
+    <div id="admtab-hors" class="ptab-content"></div>
+    <div id="admtab-acad" class="ptab-content"></div>
+    <div id="admtab-fin" class="ptab-content"></div>
+    <div id="admtab-com" class="ptab-content"></div>
+    ${iM?`<div id="admtab-dados" class="ptab-content"></div>`:''}
+  `;
+  admDash();
+}
+function admDash(){
+  const als=DB.alunos(),ts=DB.getTurmas(),is=DB.instrutores();
+  const{mes,ano}=nMes();const ms=DB.getMens();
+  const pagas=ms.filter(m=>m.status==='pago'&&m.mes===mes&&m.ano===ano).length;
+  const pend=DB.alunos().filter(a=>a.statusMatricula==='pendente');
+  const ol=RT.getOnline();
+  document.getElementById('admtab-dash').innerHTML=`
+    <div class="alert alert-ok"><span>🟢</span><span><strong>${ol.length}</strong> usuário(s) online agora: ${ol.map(o=>o.nome.split(' ')[0]).join(', ')||'—'}</span></div>
+    <div class="dash-row">
+      <div class="dash-card"><div class="dash-num" style="color:var(--red)">${als.length}</div><div class="dash-lbl">Total de alunos</div></div>
+      <div class="dash-card"><div class="dash-num" style="color:var(--green)">${als.filter(a=>a.status==='ativo').length}</div><div class="dash-lbl">Alunos ativos</div></div>
+    </div>
+    <div class="dash-row">
+      <div class="dash-card"><div class="dash-num" style="color:var(--green)">${pagas}</div><div class="dash-lbl">Pagas este mês</div></div>
+      <div class="dash-card"><div class="dash-num" style="color:var(--yellow)">${als.length-pagas}</div><div class="dash-lbl">Pendentes</div></div>
+    </div>
+    <div class="dash-row">
+      <div class="dash-card"><div class="dash-num" style="color:#64b5f6">${is.length}</div><div class="dash-lbl">Instrutores</div></div>
+      <div class="dash-card"><div class="dash-num" style="color:var(--red)">${ts.length}</div><div class="dash-lbl">Turmas</div></div>
+    </div>
+    <div class="stitle">🚀 Ações Rápidas</div>
+    <div style="display:flex;flex-direction:column;gap:7px">
+      <button class="btn bred bfull" onclick="fAddAluno()">➕ Cadastrar Aluno</button>
+      <button class="btn boutl bfull" onclick="mInst()">👨‍🏫 Gerenciar Instrutores</button>
+      <button class="btn bgrn bfull" onclick="gTdos()">🔄 Gerar Mensalidades do Mês</button>
+      <button class="btn bblue bfull" onclick="GT('graduacoes')">🏅 Ver Elegíveis</button>
+      <button class="btn bylw bfull" onclick="NOTIF.checkAll();NOTIF.updateBell();toast('✅ Alertas verificados!')">🔔 Verificar Alertas</button>
+    </div>
+    ${pend.length?`<div class="stitle mt12">⏳ Matrículas Pendentes</div>${pend.slice(0,5).map(a=>`<div class="mcard"><div class="mmes">${a.nome}</div><div style="display:flex;gap:5px"><button class="btn bgrn bsm" onclick="aprovar('${a.id}');rAdmin()">✅</button><button class="btn bmut bsm" onclick="dAluno('${a.id}');rAdmin()">❌</button></div></div>`).join('')}`:'<div class="alert alert-ok mt8"><span>✅</span><span>Nenhuma matrícula pendente.</span></div>'}
+  `;
+}
+function admHors(){
+  const hs=DB.getHors(),ts=DB.getTurmas();
+  const dOrder={Segunda:0,Terça:1,Quarta:2,Quinta:3,Sexta:4,Sábado:5,Domingo:6};
+  const sorted=[...hs].sort((a,b)=>(dOrder[a.dia]||0)-(dOrder[b.dia]||0));
+  const dias=[...new Set(sorted.map(h=>h.dia))];
+  let html=`<div class="cfg-section"><div class="cfg-head">🗓️ Grade Geral</div><div class="cfg-body">`;
+  dias.forEach(dia=>{
+    html+=`<div style="margin-bottom:12px"><div style="font-size:.66rem;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:2px;margin-bottom:6px">${dia}</div>`;
+    sorted.filter(h=>h.dia===dia).forEach(h=>{const i=hs.indexOf(h);html+=`<div class="sch-slot"><div><div class="sch-name">${h.turma}</div><div class="sch-time">${h.ini}–${h.fim}</div></div><div style="display:flex;gap:4px"><button class="btn boutl bsm bico" onclick="fEditHor(${i})">✏️</button><button class="btn bmut bsm bico" onclick="dHor(${i});admHors()">🗑️</button></div></div>`;});
+    html+='</div>';
+  });
+  html+=`<button class="btn bred bfull mt8" onclick="fAddHor()">＋ Adicionar Horário</button></div></div>`;
+  html+=`<div class="cfg-section mt8"><div class="cfg-head">🥋 Horários por Turma</div><div class="cfg-body"><div class="fg"><label>Turma</label><select id="turma-sel" onchange="document.getElementById('hor-turma-inline').innerHTML=renderHTurma(this.value)">${ts.map(t=>`<option value="${t.id}">${t.nome}</option>`).join('')}</select></div><div id="hor-turma-inline">${ts.length?renderHTurma(ts[0].id):''}</div></div></div>`;
+  document.getElementById('admtab-hors').innerHTML=html;
+}
+function renderHTurma(tid){const t=DB.byTid(tid);if(!t)return'';return(t.horarios||[]).map((h,i)=>`<div class="sch-slot"><div><div class="sch-name">${h.dia}</div><div class="sch-time">${h.ini}–${h.fim}</div></div><div style="display:flex;gap:4px"><button class="btn boutl bsm bico" onclick="fEditHorT('${tid}',${i})">✏️</button><button class="btn bmut bsm bico" onclick="dHorT('${tid}',${i});document.getElementById('hor-turma-inline').innerHTML=renderHTurma('${tid}')">🗑️</button></div></div>`).join('')+`<button class="btn bgrn bfull mt8" onclick="fHorTurma('${tid}')">＋ Adicionar Horário</button>`;}
+function admAcad(){
+  const cfg=DB.getCfg();const iM=CU?.tipo==='mestre';
+  document.getElementById('admtab-acad').innerHTML=`
+    <div class="cfg-section"><div class="cfg-head">🏫 Academia</div><div class="cfg-body">
+      <div class="fg"><label>Nome</label><input id="ac-n" value="${cfg.academia||''}"/></div>
+      <div class="fg"><label>Mestre / Instrutor Principal</label><input id="ac-in" value="${cfg.instrutor||''}"/></div>
+      <div class="fg"><label>Local</label><input id="ac-lo" value="${cfg.local||''}"/></div>
+      <div class="fg"><label>Subtítulo</label><input id="ac-sb" value="${cfg.subtitulo||''}"/></div>
+      <div class="fr"><div class="fg"><label>WhatsApp</label><input id="ac-wa" value="${cfg.wa||''}"/></div><div class="fg"><label>Instagram</label><input id="ac-ig" value="${cfg.ig||''}"/></div></div>
+      <button class="btn bred bfull" onclick="svAcad()">💾 Salvar</button>
+    </div></div>
+    ${iM?`<div class="cfg-section mt8"><div class="cfg-head">🎨 Visual</div><div class="cfg-body">
+      <div class="fg"><label>Cor Principal</label><input type="color" id="ac-cor" value="${cfg.corAcento||'#cc0000'}"/></div>
+      <div class="fg"><label>Logo (URL)</label><input id="ac-logo" value="${cfg.logo||''}" placeholder="URL da logo"/></div>
+      <label style="display:block;margin-bottom:10px"><div class="btn bmut bfull">📷 Upload Logo<input type="file" accept="image/*" style="display:none" onchange="uploadLogo(this)"></div></label>
+      <button class="btn boutl bfull" onclick="svVisual()">🎨 Aplicar</button>
+    </div></div>
+    <div class="cfg-section mt8"><div class="cfg-head">💳 Planos</div><div class="cfg-body">
+      ${(cfg.planos||[]).map((p,i)=>`<div style="margin-bottom:9px;border:1px solid var(--border);border-radius:9px;padding:10px"><div class="fr"><input id="pl-n-${i}" value="${p.nome}" placeholder="Nome"/><input id="pl-p-${i}" value="${p.preco}" placeholder="Preço"/></div><div class="fg" style="margin-top:6px;margin-bottom:0"><input id="pl-d-${i}" value="${p.desc||''}" placeholder="Descrição"/></div></div>`).join('')}
+      <button class="btn bgrn bfull mt8" onclick="addPlano()">＋ Plano</button>
+      <button class="btn bred bfull mt8" onclick="svPlanos()">💾 Salvar Planos</button>
+    </div></div>`:''}
+  `;
+}
+function svAcad(){const cfg=DB.getCfg();const m={n:'academia',in:'instrutor',lo:'local',sb:'subtitulo'};['n','in','lo','sb'].forEach(k=>{const el=document.getElementById('ac-'+k);if(el&&el.value.trim())cfg[m[k]]=el.value.trim();});cfg.wa=(document.getElementById('ac-wa').value.replace(/\D/g,'')||cfg.wa);cfg.ig=(document.getElementById('ac-ig').value.replace('@','')||cfg.ig);DB.saveCfg(cfg);toast('✅ Salvo!');SUI();}
+function svVisual(){const cfg=DB.getCfg();cfg.corAcento=document.getElementById('ac-cor').value;const logo=document.getElementById('ac-logo').value.trim();if(logo)cfg.logo=logo;DB.saveCfg(cfg);document.documentElement.style.setProperty('--red',cfg.corAcento);toast('🎨 Aplicado!');SUI();}
+function uploadLogo(input){const f=input.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const cfg=DB.getCfg();cfg.logo=e.target.result;DB.saveCfg(cfg);toast('✅ Logo carregada!');SUI();};r.readAsDataURL(f);}
+function addPlano(){const cfg=DB.getCfg();cfg.planos.push({nome:'Novo Plano',preco:'R$ 0/mês',desc:''});DB.saveCfg(cfg);admAcad();}
+function svPlanos(){const cfg=DB.getCfg();(cfg.planos||[]).forEach((_,i)=>{const n=document.getElementById(`pl-n-${i}`)?.value.trim(),p=document.getElementById(`pl-p-${i}`)?.value.trim(),d=document.getElementById(`pl-d-${i}`)?.value.trim();if(n)cfg.planos[i].nome=n;if(p)cfg.planos[i].preco=p;if(d!==undefined)cfg.planos[i].desc=d;});DB.saveCfg(cfg);toast('✅ Planos salvos!');}
+function admFin(){let html='';for(let i=0;i<6;i++){const d=new Date();d.setMonth(d.getMonth()-i);const m=d.getMonth()+1,a=d.getFullYear();const mm=DB.getMens().filter(x=>x.mes===m&&x.ano===a);const pg=mm.filter(x=>x.status==='pago').length,pn=mm.filter(x=>x.status!=='pago').length;html+=`<div class="dash-card" style="margin-bottom:7px"><div style="display:flex;justify-content:space-between"><strong>${MESES[m-1]} ${a}</strong></div><div style="display:flex;gap:16px;margin-top:6px"><span style="color:var(--green);font-size:.82rem">✅ ${pg} pagas</span><span style="color:var(--yellow);font-size:.82rem">⏳ ${pn} pend.</span></div></div>`;}document.getElementById('admtab-fin').innerHTML=html+`<div style="display:flex;gap:7px;margin-top:10px"><button class="btn bred" style="flex:1" onclick="gTdos()">🔄 Gerar Mês</button></div>`;}
+function admCom(){document.getElementById('admtab-com').innerHTML=`<div class="cfg-section"><div class="cfg-head">📢 Novo Comunicado</div><div class="cfg-body"><div class="fg"><label>Título</label><input id="bc-t" placeholder="Título"/></div><div class="fg"><label>Mensagem</label><textarea id="bc-m" placeholder="Conteúdo..."></textarea></div><div class="fg"><label>Categoria</label><select id="bc-b"><option value="📢 Informativo">📢 Informativo</option><option value="⚠️ Aviso">⚠️ Aviso</option><option value="🏆 Competição">🏆 Competição</option><option value="🥋 Graduação">🥋 Graduação</option><option value="📅 Evento">📅 Evento</option></select></div><button class="btn bred bfull" onclick="svBroadcast()">📢 Publicar para Todos</button></div></div><div class="stitle mt8">Publicados Recentemente</div>${DB.getNots().slice(0,4).map(n=>`<div class="ncard"><div class="nhdr"><div class="nbdg">${n.badge}</div><h3>${n.titulo}</h3></div><div class="nbody">${n.corpo.slice(0,60)}...</div></div>`).join('')}`;}
+function svBroadcast(){const t=document.getElementById('bc-t').value.trim(),m=document.getElementById('bc-m').value.trim();if(!t||!m){toast('Preencha título e mensagem','err');return;}const ns=DB.getNots();ns.unshift({id:DB.uid(),titulo:t,corpo:m,badge:document.getElementById('bc-b').value,autor:CU?.nome||'Admin',data:new Date().toISOString().slice(0,10)});DB.saveNots(ns);NOTIF.create('comunicado','📢 '+t,m.slice(0,80));toast('✅ Publicado!');document.getElementById('bc-t').value='';document.getElementById('bc-m').value='';}
+function admDados(){document.getElementById('admtab-dados').innerHTML=`<div class="cfg-section"><div class="cfg-head">💾 Backup</div><div class="cfg-body"><button class="btn bred bfull" onclick="exportData()">⬇️ Exportar Backup JSON</button><div class="sep"></div><label style="display:block"><div class="btn bylw bfull">⬆️ Importar<input type="file" accept=".json" onchange="importData(this)" style="display:none"/></div></label></div></div><div class="cfg-section mt8"><div class="cfg-head">📊 Dados</div><div class="cfg-body"><div class="irow"><span class="ik">Alunos</span><strong>${DB.alunos().length}</strong></div><div class="irow"><span class="ik">Instrutores</span><strong>${DB.instrutores().length}</strong></div><div class="irow"><span class="ik">Presenças</span><strong>${DB.getPres().length}</strong></div><div class="irow"><span class="ik">Mensalidades</span><strong>${DB.getMens().length}</strong></div></div></div><div class="cfg-section mt8"><div class="cfg-head" style="color:#ff6b6b">⚠️ Risco</div><div class="cfg-body"><button class="btn" style="background:#2a0000;border:1px solid #6a0000;color:#ff6b6b;width:100%;display:flex;" onclick="resetData()">🗑️ Resetar Tudo</button></div></div>`;}
+function exportData(){const data={cfg:DB.getCfg(),users:DB.getUsers(),turmas:DB.getTurmas(),pres:DB.getPres(),mens:DB.getMens(),hors:DB.getHors(),nots:DB.getNots(),v:'4.0',at:new Date().toISOString()};const b=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`elite_mp_${new Date().toISOString().slice(0,10)}.json`;a.click();toast('✅ Backup exportado!');}
+function importData(input){const f=input.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{try{const d=JSON.parse(e.target.result);if(!confirm('Importar? Os dados atuais serão substituídos.'))return;if(d.cfg)DB.saveCfg(d.cfg);if(d.users)DB.s('em_users',d.users);if(d.turmas)DB.s('em_turmas',d.turmas);if(d.pres)DB.s('em_pres',d.pres);if(d.mens)DB.s('em_mens',d.mens);if(d.hors)DB.s('em_hors',d.hors);if(d.nots)DB.s('em_nots',d.nots);toast('✅ Importado!');setTimeout(()=>location.reload(),1200);}catch{toast('❌ Arquivo inválido','err');}};r.readAsText(f);}
+function resetData(){if(!confirm('APAGAR TUDO?'))return;if(prompt('Digite RESET:')!=='RESET'){toast('Cancelado');return;}['em_cfg','em_users','em_turmas','em_pres','em_mens','em_hors','em_nots','em_notifs'].forEach(k=>localStorage.removeItem(k));setTimeout(()=>location.reload(),800);}
+
+// ══════════════════════════════════════════════════════════
+// MATRÍCULA
+// ══════════════════════════════════════════════════════════
+function rMat(){
+  const cfg=DB.getCfg(),pls=cfg.planos||[];
+  document.getElementById('cMat').innerHTML=`
+    <div style="background:linear-gradient(135deg,#1a0000,#0a0a0a);border:1px solid #2a0000;border-radius:15px;padding:16px;text-align:center;margin-bottom:15px"><div style="font-size:2.5rem;margin-bottom:6px">📋</div><h2 style="font-size:1.05rem;font-weight:900">Matrícula Online</h2><p style="color:var(--muted);font-size:.75rem;margin-top:5px;line-height:1.5">Preencha e entraremos em contato pelo WhatsApp!</p></div>
+    <div class="form-section"><div class="form-section-lbl">👤 Dados</div></div>
+    <div class="fg"><label>Nome Completo *</label><input id="m-n" placeholder="Seu nome"/></div>
+    <div class="fr"><div class="fg"><label>Idade *</label><input type="number" id="m-i" min="4" max="80" placeholder="25"/></div><div class="fg"><label>Sexo</label><select id="m-s"><option value="">—</option><option>Masculino</option><option>Feminino</option></select></div></div>
+    <div class="fg"><label>WhatsApp *</label><input type="tel" id="m-t" placeholder="(91) 9 9999-9999"/></div>
+    <div class="fg"><label>E-mail</label><input type="email" id="m-e"/></div>
+    <div class="form-section"><div class="form-section-lbl">🥋 Experiência</div></div>
+    <div class="fg"><label>Faixa Atual *</label><select id="m-f"><option value="">Selecione</option><option>⚪ Sem experiência</option>${Object.entries(BC).map(([k,v])=>`<option value="${k}">Faixa ${v.l}</option>`).join('')}</select></div>
+    <div class="fg"><label>Tempo no JJ</label><select id="m-x"><option value="">—</option><option>Nunca treinei</option><option>Menos de 6 meses</option><option>6 meses a 1 ano</option><option>1 a 3 anos</option><option>Mais de 3 anos</option></select></div>
+    ${pls.length?`<div class="form-section"><div class="form-section-lbl">💳 Plano</div></div>${pls.map((p,i)=>`<div class="plcard ${i===PS?'sel':''}" id="pl-${i}" onclick="selPlano(${i})"><div class="plchk">${i===PS?'✓':''}</div><div class="pltop"><span class="plnome">${p.nome}</span><span class="plpreco">${p.preco}</span></div><div class="pldesc">${p.desc||''}</div></div>`).join('')}`:''}
+    <div class="fg"><label>Observações</label><textarea id="m-o" placeholder="Dúvidas, restrições..."></textarea></div>
+    <button class="btn bred bfull" onclick="svMat()">✅ Enviar Solicitação</button>
+    <p style="text-align:center;font-size:.67rem;color:var(--muted);margin-top:8px">🔒 Dados usados apenas para contato</p>
+  `;
+}
+function selPlano(i){PS=i;document.querySelectorAll('.plcard').forEach((el,n)=>{el.classList.toggle('sel',n===i);el.querySelector('.plchk').textContent=n===i?'✓':'';});}
+function svMat(){
+  const n=document.getElementById('m-n').value.trim(),t=document.getElementById('m-t').value.trim(),f=document.getElementById('m-f').value,id_=document.getElementById('m-i').value.trim();
+  if(!n||!t||!f||!id_){toast('Preencha os campos obrigatórios (*)','err');return;}
+  const cfg=DB.getCfg(),pl=(cfg.planos||[])[PS];const tel=t.replace(/\D/g,'');
+  const novo={id:DB.uid(),tipo:'aluno',nome:n,username:genUsername(n),senha:tel.slice(-4)||'0000',foto:null,telefone:tel,email:document.getElementById('m-e').value,dataNascimento:'',sexo:document.getElementById('m-s').value,faixa:'branca',grau:0,dataInicioFaixa:new Date().toISOString().slice(0,10),dataInicioJJ:new Date().toISOString().slice(0,10),plano:pl?pl.nome+' — '+pl.preco:'—',status:'pendente',statusMatricula:'pendente',turmaIds:[],dataCadastro:new Date().toISOString().slice(0,10),obs:document.getElementById('m-o').value};
+  const us=DB.getUsers();const ex=us.findIndex(u=>u.tipo==='aluno'&&genUsername(u.nome)===genUsername(n));
+  if(ex>=0)us[ex]={...us[ex],...novo,id:us[ex].id};else us.push(novo);
+  DB.saveUsers(us);NOTIF.create('novo_aluno','👥 Nova Matrícula','Solicitação de '+n+' aguardando aprovação.');
+  const msg=encodeURIComponent(`🥋 *MATRÍCULA — ${cfg.academia||'Elite MP Team'}*\n\n👤 *Nome:* ${n}\n🎂 *Idade:* ${id_}\n📱 *Tel:* ${t}\n🥋 *Faixa:* ${f}\n💳 *Plano:* ${pl?pl.nome:'—'}\n📝 *Obs:* ${document.getElementById('m-o').value||'—'}`);
+  window.open(`https://wa.me/${cfg.wa||'5591999649386'}?text=${msg}`,'_blank');
+  document.getElementById('cMat').innerHTML=`<div style="text-align:center;padding:44px 18px"><div style="font-size:3rem;margin-bottom:13px">🎉</div><h3 style="font-size:1.05rem;color:var(--green)">Solicitação Enviada!</h3><p style="font-size:.78rem;color:var(--muted);margin-top:9px;line-height:1.6">Olá <strong>${n.split(' ')[0]}</strong>!<br>Aguarde o contato pelo WhatsApp.<br><strong>OSS! 🥋</strong></p><button class="btn bred bfull" style="margin-top:18px" onclick="rMat()">📋 Nova Solicitação</button></div>`;
+}
+
+// ══════════════════════════════════════════════════════════
+// INIT
+// ══════════════════════════════════════════════════════════
+(function(){
+  // Inicializa dados se não existirem
+  if(!localStorage.getItem('em_users'))DB.s('em_users',DUSR);
+  if(!localStorage.getItem('em_turmas'))DB.s('em_turmas',DTUR);
+  if(!localStorage.getItem('em_hors'))DB.s('em_hors',DHOR);
+  if(!localStorage.getItem('em_nots'))DB.s('em_nots',DNOT);
+  if(!localStorage.getItem('em_cfg'))DB.s('em_cfg',DCFG);
+  // Migração v2: atualizar credenciais do Vitor Vaz
+  const us=DB.getUsers();let changed=false;
+  const vitorIdx=us.findIndex(u=>u.id==='u_vitor');
+  if(vitorIdx>=0&&(us[vitorIdx].username!=='vitorvaz'||us[vitorIdx].senha!=='vaz2204')){
+    us[vitorIdx].username='vitorvaz';us[vitorIdx].senha='vaz2204';changed=true;
+  }
+  // Migração: garante que todos os usuários têm username
+  us.forEach(u=>{if(!u.username){u.username=genUsername(u.nome).replace(/\s+/g,'');changed=true;}});
+  if(changed)DB.s('em_users',us);
+  RT.init();
+  SR('aluno');
+  document.getElementById('MB').addEventListener('click',function(e){if(e.target===this)CM();});
+  setInterval(()=>{RT.updateCnt();NOTIF.updateBell();},12000);
+})();
+</script>
+
+<!-- MELHORIAS AUTOMÁTICAS -->
+<script>
+window.addEventListener('load',()=>{
+  const cfg=window.DB?.getCfg?.()||{};
+  const linkAluno = window.location.href.split('#')[0] + '?acesso=aluno';
+  const hero=document.getElementById('hCards');
+  if(hero && !document.getElementById('linkAlunoCard')){
+    const div=document.createElement('div');
+    div.id='linkAlunoCard';
+    div.className='qcard';
+    div.innerHTML='<div class="qi">🔗</div><h3>Link dos Alunos</h3><p>Compartilhe o acesso</p>';
+    div.onclick=()=>navigator.clipboard.writeText(linkAluno).then(()=>alert('Link copiado: '+linkAluno));
+    hero.prepend(div);
+  }
+});
+</script>
+
+</body>
+</html>
